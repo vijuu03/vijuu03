@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="248" viewBox="0 0 880 248" role="img">
 <title>xi3ju contribution calendar</title>
-<desc>Column height shows the daily GitHub activity level from 0 to 4, 28 Dec 2025 – 27 Dec 2026.</desc>
+<desc>Column height shows the daily GitHub activity level from 0 to 4, 29 Dec 2025 – 28 Dec 2026.</desc>
 <defs>
 <linearGradient id="paper" x2="1" y2=".35">
 <stop stop-color="#faf7ec"/><stop offset="1" stop-color="#edf1e2"/>
@@ -14,7 +14,7 @@
 <path d="M10 13Q5 7 10 1Q15 6 10 13" fill="#d98d47"/>
 </g>
 <text x="58" y="35" font-family="Georgia,serif" font-size="24" fill="#153f35">Contribution calendar</text>
-<text x="856" y="33" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#425f54">28 Dec 2025 – 27 Dec 2026</text>
+<text x="856" y="33" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#425f54">29 Dec 2025 – 28 Dec 2026</text>
 <g font-family="Arial,sans-serif" font-size="14" fill="#425f54">
 <text x="26" y="66">Daily level</text>
 <rect x="108" y="54" width="13" height="13" rx="3" fill="#dce5d4"/><text x="125" y="66">0</text>
@@ -22,7 +22,6 @@
 <rect x="184" y="54" width="13" height="13" rx="3" fill="#6fa77a"/><text x="201" y="66">2</text>
 <rect x="222" y="54" width="13" height="13" rx="3" fill="#36795e"/><text x="239" y="66">3</text>
 <rect x="260" y="54" width="13" height="13" rx="3" fill="#134d42"/><text x="277" y="66">4</text>
-<g><title>2025-12-28: level 0</title><path fill="#c1d1bb" d="M90 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M97 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M90 113l7 -4 6 4 -6 4Z"/></g>
 <g><title>2026-01-04: level 0</title><path fill="#c1d1bb" d="M104 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M111 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M104 113l7 -4 6 4 -6 4Z"/></g>
 <text x="82" y="232" text-anchor="middle">Jan</text>
 <g><title>2026-01-11: level 0</title><path fill="#c1d1bb" d="M118 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M125 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M118 113l7 -4 6 4 -6 4Z"/></g>
@@ -139,6 +138,7 @@
 <g><title>2026-12-07: level 4</title><path fill="#0e3e32" d="M769 92l7 4V134l-7 -4Z"/><path fill="#0c332b" d="M776 96l6 -4V130l-6 4Z"/><path fill="#134d42" d="M769 92l7 -4 6 4 -6 4Z"/></g>
 <g><title>2026-12-14: level 2</title><path fill="#528e67" d="M783 110l7 4V134l-7 -4Z"/><path fill="#3f7556" d="M790 114l6 -4V130l-6 4Z"/><path fill="#6fa77a" d="M783 110l7 -4 6 4 -6 4Z"/></g>
 <g><title>2026-12-21: level 3</title><path fill="#23614a" d="M797 101l7 4V134l-7 -4Z"/><path fill="#184e41" d="M804 105l6 -4V130l-6 4Z"/><path fill="#36795e" d="M797 101l7 -4 6 4 -6 4Z"/></g>
+<g><title>2026-12-28: level 0</title><path fill="#c1d1bb" d="M811 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M818 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M811 128l7 -4 6 4 -6 4Z"/></g>
 <g><title>2025-12-30: level 0</title><path fill="#c1d1bb" d="M76 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M83 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M76 143l7 -4 6 4 -6 4Z"/></g>
 <g><title>2026-01-06: level 0</title><path fill="#c1d1bb" d="M90 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M97 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M90 143l7 -4 6 4 -6 4Z"/></g>
 <g><title>2026-01-13: level 0</title><path fill="#c1d1bb" d="M104 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M111 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M104 143l7 -4 6 4 -6 4Z"/></g>
