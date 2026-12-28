@@ -94,7 +94,7 @@ A PowerShell interface for reviewing and changing Windows settings.
 ## GitHub activity
 
 <!-- STREAKS-START -->
-<p><img src="streaks.svg" width="100%" alt="Current streak of 17 days (11 Dec – 27 Dec 2026). Longest streak of 17 days (11 Dec – 27 Dec 2026)" /></p>
+<p><img src="streaks.svg" width="100%" alt="Current streak of 18 days (11 Dec – 28 Dec 2026). Longest streak of 18 days (11 Dec – 28 Dec 2026)" /></p>
 <!-- STREAKS-END -->
 
 <picture>

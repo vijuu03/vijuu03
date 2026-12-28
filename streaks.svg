@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="880" height="148" viewBox="0 0 880 148" role="img">
-<title>Current streak of 17 days (11 Dec – 27 Dec 2026). Longest streak of 17 days (11 Dec – 27 Dec 2026)</title>
+<title>Current streak of 18 days (11 Dec – 28 Dec 2026). Longest streak of 18 days (11 Dec – 28 Dec 2026)</title>
 <defs>
         <clipPath id="card"><rect width="432" height="148" rx="16"/></clipPath>
         <g id="leaf">
@@ -24,8 +24,8 @@
 <use xlink:href="#leaf" color="#87a875" transform="translate(410 98) rotate(55) scale(0.9)"/>
 <use xlink:href="#leaf" color="#235f4f" transform="translate(361 62) rotate(37) scale(1.07)"/>
 <text x="26" y="37" font-family="Georgia,serif" font-size="24" fill="#153f35">Current streak</text>
-        <text x="24" y="91" font-family="Georgia,serif" font-size="48" fill="#153f35">17 days</text>
-        <text x="26" y="124" font-family="Arial,sans-serif" font-size="17" fill="#425f54">11 Dec – 27 Dec 2026</text>
+        <text x="24" y="91" font-family="Georgia,serif" font-size="48" fill="#153f35">18 days</text>
+        <text x="26" y="124" font-family="Arial,sans-serif" font-size="17" fill="#425f54">11 Dec – 28 Dec 2026</text>
         </g>
 <g transform="translate(440 0)" clip-path="url(#card)">
         <rect width="432" height="148" fill="#fbf1df"/>
@@ -52,7 +52,7 @@
 <use xlink:href="#petal" transform="rotate(315)"/>
 <circle r="8" fill="#995032"/><circle r="4" fill="#f7cf74"/></g>
 <text x="26" y="37" font-family="Georgia,serif" font-size="24" fill="#83412e">Longest streak</text>
-        <text x="24" y="91" font-family="Georgia,serif" font-size="48" fill="#83412e">17 days</text>
-        <text x="26" y="124" font-family="Arial,sans-serif" font-size="17" fill="#425f54">11 Dec – 27 Dec 2026</text>
+        <text x="24" y="91" font-family="Georgia,serif" font-size="48" fill="#83412e">18 days</text>
+        <text x="26" y="124" font-family="Arial,sans-serif" font-size="17" fill="#425f54">11 Dec – 28 Dec 2026</text>
         </g>
 </svg>
