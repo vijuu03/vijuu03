@@ -708,26 +708,19 @@ def lang_items(languages_pct):
 
 def graph_svg(days, username=USERNAME):
     """Draw the latest 365 daily levels with taller columns for more activity."""
+    import night_city as nc
+
     ordered = sorted(days)[-365:]
     if not ordered:
         raise ValueError("No contribution levels available")
     first = date.fromisoformat(ordered[0])
     offset = (first.weekday() + 1) % 7
     interval = f"{fmt_day_year(ordered[0])} – {fmt_day_year(ordered[-1])}"
-    parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="880" height="248" viewBox="0 0 880 248" role="img">',
-        f'<title>{esc(username)} contribution calendar</title>',
-        f'<desc>Column height shows the daily GitHub activity level from 0 to 4, {interval}.</desc>',
-        panel(880, 248, "Contribution calendar", interval),
-        f'<g font-family="Arial,sans-serif" font-size="14" fill="{LABEL}">',
-        '<text x="26" y="66">Daily level</text>',
-    ]
-    for i, color in enumerate(LEVELS):
-        x = 108 + 38 * i
-        parts.append(f'<rect x="{x}" y="54" width="13" height="13" rx="3" fill="{color}"/>'
-                     f'<text x="{x + 17}" y="66">{i}</text>')
-    left = ("#c1d1bb", "#80a679", "#528e67", "#23614a", "#0e3e32")
-    right = ("#afc2aa", "#618963", "#3f7556", "#184e41", "#0c332b")
+    parts = nc.activity_card(nc.W, 269, "Contribution calendar",
+                             f"Daily GitHub activity for @{username} from 0 to 4, {interval}.",
+                             720, interval)
+    left = ("#24194e", "#4826a1", "#6637a3", "#166177", "#12548b")
+    right = ("#180f39", "#301869", "#402472", "#103452", "#112c66")
     # Draw the back row first so the visible faces overlap in depth order.
     cells = []
     for day in ordered:
@@ -735,17 +728,23 @@ def graph_svg(days, username=USERNAME):
         week, row = divmod((d - first).days + offset, 7)
         cells.append((row, week, d, day))
     for row, week, d, day in sorted(cells):
-        x, y = 90 + week * 14 - row * 7, 111 + row * 15
+        x, y = 90 + week * 15 - row * 7, 120 + row * 16
         level = max(0, min(4, int(days[day])))
         top = y - 2 - level * 9
-        parts.append(f'<g><title>{day}: level {level}</title>'
+        parts.append(f'<g data-day="{day}" data-level="{level}"><title>{day}: level {level}</title>'
                      f'<path fill="{left[level]}" d="M{x} {top+4}l7 4V{y+8}l-7 -4Z"/>'
-                     f'<path fill="{right[level]}" d="M{x+7} {top+8}l6 -4V{y+4}l-6 4Z"/>'
-                     f'<path fill="{LEVELS[level]}" d="M{x} {top+4}l7 -4 6 4 -6 4Z"/></g>')
+                     f'<path fill="{right[level]}" d="M{x+7} {top+8}l6 -4V{y+4}l-6 4Z"/>')
+        roof = f'M{x} {top+4}l7 -4 6 4 -6 4Z'
+        if level:
+            parts.append(f'<path fill="{LEVELS[level]}" d="{roof}" opacity=".6" filter="url(#glow)"/>')
+            for floor in range(level):
+                light = nc.GOLD if (row + floor + week) % 3 == 0 else nc.LAVENDER
+                parts.append(f'<rect x="{x+2+7*(floor%2)}" y="{top+10+floor*9}" '
+                             f'width="2" height="2.5" fill="{light}"/>')
+        parts.append(f'<path fill="{LEVELS[level]}" d="{roof}"/></g>')
         if row == 0 and d.day <= 7:
-            parts.append(f'<text x="{x-22}" y="232" text-anchor="middle">{MONTHS_SHORT[d.month-1]}</text>')
-    parts.append('</g></svg>')
-    return "\n".join(parts) + "\n"
+            parts.append(nc.label(x-22, 248, MONTHS_SHORT[d.month-1], 15, nc.LAVENDER, 600, anchor="middle"))
+    return nc.finish(parts)
 
 
 def streak_labels(streaks):

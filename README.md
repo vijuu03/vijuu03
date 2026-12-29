@@ -27,10 +27,12 @@
 
 </details>
 
-## 🐍 GitHub Activity
+<p align="center">
+  <img src="assets/night/activity.svg" width="100%" alt="GitHub Activity">
+</p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/vijuu03/vijuu03/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated snake collecting my GitHub contributions">
+  <img src="https://raw.githubusercontent.com/vijuu03/vijuu03/output/github-contribution-grid-snake-dark.svg?v=night-city" width="100%" alt="Animated neon snake collecting my GitHub contributions">
 </p>
 
 <p align="center">

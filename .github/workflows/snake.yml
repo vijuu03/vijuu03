@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - "botanical.py"
+      - "night_city.py"
       - ".github/workflows/snake.yml"
 
 permissions:
@@ -32,7 +33,7 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-      - name: Apply the botanical theme
+      - name: Apply the Night City theme
         run: python3 botanical.py
       - uses: actions/checkout@v4
         with:
@@ -46,6 +47,6 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add github-contribution-grid-snake{,-dark}.svg
           if ! git diff --cached --quiet; then
-            git commit -m "Refresh the botanical contribution snake"
+            git commit -m "Refresh the Night City contribution snake"
             git push origin HEAD:output
           fi

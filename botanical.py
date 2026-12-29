@@ -1,10 +1,12 @@
-"""Shared SVG decoration for profile activity and Platane/snk output."""
+"""Style Platane/snk with Night City. Retain helpers for older profile cards."""
 
 import re
 from pathlib import Path
 from xml.etree import ElementTree
 
-LEVELS = ("#dce5d4", "#aac998", "#6fa77a", "#36795e", "#134d42")
+import night_city as nc
+
+LEVELS = nc.LEVELS
 INK = "#153f35"
 LABEL = "#425f54"
 
@@ -34,9 +36,8 @@ def style_snake(svg, dark=False):
     if not viewport or "class=\"c" not in svg or "class=\"s " not in svg:
         raise ValueError("Unexpected contribution snake layout")
     x, y, w, h = map(int, viewport.groups())
-    levels = ("#c5d7c3", "#95bb88", "#5e9870", "#2f7158", "#0c4138") if dark else LEVELS
-    colors = {"cb": "#20493212", "cs": "#b95028" if dark else "#cc5e2b", "ce": levels[0]}
-    colors.update((f"c{i}", color) for i, color in enumerate(levels))
+    colors = {"cb": "#c5c5fb1c", "cs": nc.PINK, "ce": LEVELS[0]}
+    colors.update((f"c{i}", color) for i, color in enumerate(LEVELS))
     for key, color in colors.items():
         svg, count = re.subn(rf"--{key}:[^;}}]+", f"--{key}:{color}", svg)
         if not count:
@@ -51,15 +52,19 @@ def style_snake(svg, dark=False):
     svg = re.sub(r'<rect class="c(?: (\w+))?"', square, svg)
     svg = re.sub(r'<rect class="[su] \w+"', r'\g<0> fill="none"', svg)
     reduced = "@media(prefers-reduced-motion:reduce){.s,.u{display:none}.c{animation:none!important}}"
-    svg = svg.replace("</style>", reduced + "</style>", 1)
+    neon = (".s{stroke:#ffe0f6;stroke-width:.6px;filter:drop-shadow(0 0 3px #ff51b5)}"
+            ".s.s0{fill:#ffdf84;stroke:#fffadd;stroke-width:1.1px;filter:drop-shadow(0 0 4px #ffb951)}"
+            ".s.s1{fill:#ffae90}.s.s2{fill:#ff80bd}.s.s3{fill:#f357bc}")
+    svg = svg.replace("</style>", neon + reduced + "</style>", 1)
     # Keep the animation inside its original coordinate system.
-    width, height = w + 16, h + 66
+    width, height = w + 40, h + 66
     body = svg.split(">", 1)[1].rsplit("</svg>", 1)[0]
-    result = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" '
-              f'width="{width}" height="{height}" role="img">\n'
-              '<title>GitHub contribution snake</title>\n'
-              + panel(width, height, "Contribution snake", dark=dark)
-              + f'\n<g transform="translate({8-x} {50-y})">{body}</g>\n</svg>\n')
+    parts = nc.activity_card(width, height, "Contribution snake",
+                             "A snake collecting daily GitHub contributions.", 719)
+    parts.append(f'<rect x="{20-x}" y="{height-32}" width="{w+2*x}" height="12" '
+                 'rx="3" fill="#1c123f" stroke="#594099"/>')
+    parts.append(f'<g transform="translate({20-x} {50-y})">{body}</g>')
+    result = nc.finish(parts)
     ElementTree.fromstring(result)
     return result
 

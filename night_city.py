@@ -20,6 +20,7 @@ CYAN, MINT, PURPLE, VIOLET, GOLD, PINK = (
     "#23defb", "#42f5d5", "#bc76ff", "#8942ff", "#ffdf84", "#ff79cb")
 INK, LAVENDER = "#fbfaff", "#c5c5fb"
 ROOFS = [CYAN, MINT, PURPLE, VIOLET]
+LEVELS = ("#392d70", VIOLET, PURPLE, MINT, CYAN)
 FONT = "Arial,Helvetica,sans-serif"
 MONO = "ui-monospace,Consolas,'Liberation Mono',monospace"
 W = 920
@@ -103,6 +104,26 @@ def card(w, h, name, seed, *, sky=True, desc=""):
 
 def finish(parts):
     return '\n'.join(parts + ['</g></svg>\n'])
+
+
+def activity_card(w, h, heading, desc, seed, dates=None):
+    """Use the same sky and ordered activity colors for both GitHub grids."""
+    parts = card(w, h, heading, seed, desc=desc)
+    parts.append(title(36, 41, heading))
+    if dates:
+        parts.append(label(w-36, 41, dates, 16, LAVENDER, 500, anchor="end"))
+        parts.append(label(36, 73, "Daily level", 15, LAVENDER, 600))
+        for i, color in enumerate(LEVELS):
+            x = 131 + i*43
+            parts.append(f'<path fill="{color}" d="M{x-10} 68l10 -5 10 5 -10 5Z"/>')
+            parts.append(label(x+14, 73, i, 15, LAVENDER, 600))
+    else:
+        parts.append(label(w-231, 41, "Less", 15, LAVENDER, 600))
+        for i, color in enumerate(LEVELS):
+            x = w-183 + i*20
+            parts.append(f'<rect x="{x}" y="29" width="14" height="14" rx="3" fill="{color}"/>')
+        parts.append(label(w-36, 41, "More", 15, LAVENDER, 600, anchor="end"))
+    return parts
 
 
 def moon(x,y,r,photo=""):
@@ -209,7 +230,7 @@ def city(data):
           '<path d="M-12 0L0 5 12 0v4L0 9 -12 4Z" fill="#151034"/><path d="M0 5L12 0v4L0 9Z" fill="#22174f"/></g></defs>']
     p += [title(36,42,"Daily activity"),label(36,74,"Less",15,LAVENDER,600),
           label(218,74,"More",15,LAVENDER,600)]
-    for i,col in enumerate(["#3e306d",VIOLET,PURPLE,MINT,CYAN]):
+    for i,col in enumerate(LEVELS):
         x = 91+i*26
         p.append(f'<path d="M{x-11} 69l11 -5 11 5 -11 5Z" fill="{col}"/>')
     # One row per weekday. Perspective reserves a larger footprint for recent weeks.
@@ -238,7 +259,7 @@ def city(data):
             p.append(f'<use xlink:href="#lot" transform="translate({x:.1f} {y:.1f}) scale({scale:.2f})"/>')
         else:
             # All buildings have a static full-height rendering without CSS.
-            col = [None,VIOLET,PURPLE,MINT,CYAN][level]
+            col = LEVELS[level]
             p.append(tower(key,round(x,1),round(y,1),round(scale*12,1),level*32+9,col,
                            mast=level>=3,grow=(wk*.024+row*.038)))
         p.append('</g>')
@@ -358,6 +379,7 @@ def render(data, username, offline, graph_svg):
         'city': city(dict(data,username=username)),
         'stats': stats(data),
         'languages': languages(data),
+        'activity': strip("GitHub activity",95),
         'projects': strip("Skyline landmarks",73),
         'contact': strip("Find me downtown",60),
     }

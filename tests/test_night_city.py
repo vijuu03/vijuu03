@@ -8,6 +8,7 @@ from unittest.mock import patch
 from xml.etree import ElementTree as ET
 
 import night_city as nc
+from botanical import style_snake
 import render_datastory as data
 
 
@@ -40,6 +41,33 @@ class NightCityTests(unittest.TestCase):
         for s in ("Current streak","Longest streak","1","29","day","days"):
             self.assertIn(f">{s}</text>",svg)
         self.assertIn("prefers-reduced-motion:reduce",svg)
+
+    def test_activity_calendar_matches_city_by_date_and_color(self):
+        calendar = ET.fromstring(data.graph_svg(self.profile["contrib_days"]))
+        city = ET.fromstring(nc.city(self.profile))
+        def plots(root):
+            return {plot.get("data-day"): int(plot.get("data-level"))
+                    for plot in root.findall('.//*[@data-day]')}
+        self.assertEqual(len(plots(calendar)), 365)
+        self.assertEqual(plots(calendar), plots(city))
+        for cell in calendar.findall('.//*[@data-day]'):
+            self.assertEqual(cell[-1].get("fill"), nc.LEVELS[int(cell.get("data-level"))])
+
+    def test_snake_animates_on_the_shared_grid(self):
+        source = ('<svg viewBox="-16 -32 880 192"><style>'
+                  ':root{--cb:#abc;--cs:#abc;--ce:#abc;--c0:#aaa;--c1:#bbb;--c2:#ccc;--c3:#ddd;--c4:#eee}'
+                  '@keyframes s0{50%{transform:translate(16px,0px)}}'
+                  '.c.c1{fill:var(--c2)}.s.s0{animation-name:s0}</style>'
+                  '<rect class="c c1" x="2" y="2"/><rect class="s s0"/></svg>')
+        themed = style_snake(source, dark=True)
+        root = ET.fromstring(themed)
+        self.assertEqual(root.get("width"), str(nc.W))
+        self.assertEqual(root.find('.//*[@class="c c1"]').get("fill"), nc.LEVELS[2])
+        self.assertIn('@keyframes s0{50%{transform:translate(16px,0px)}}', themed)
+        self.assertIn('.s.s0{animation-name:s0}', themed)
+        self.assertIn('prefers-reduced-motion:reduce', themed)
+        for i, color in enumerate(nc.LEVELS):
+            self.assertIn(f'--c{i}:{color}', themed)
 
     def test_offline_render_is_self_contained_and_repeatable(self):
         icons = (nc.ROOT / "profile/icons.json").read_bytes()

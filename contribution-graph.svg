@@ -1,402 +1,1030 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="248" viewBox="0 0 880 248" role="img">
-<title>vijuu03 contribution calendar</title>
-<desc>Column height shows the daily GitHub activity level from 0 to 4, 30 Dec 2025 – 29 Dec 2026.</desc>
-<defs>
-<linearGradient id="paper" x2="1" y2=".35">
-<stop stop-color="#faf7ec"/><stop offset="1" stop-color="#edf1e2"/>
-</linearGradient>
-</defs>
-<rect width="880" height="248" rx="16" fill="url(#paper)"/>
-<g transform="translate(24 13)">
-<path d="M3 25Q7 14 19 4" fill="none" stroke="#36795e" stroke-width="1.5"/>
-<path d="M6 20Q-1 16 1 7Q9 11 6 20M13 11Q14 2 24 1Q22 9 13 11" fill="#286653"/>
-<path d="M8 17Q14 10 23 15Q16 21 8 17" fill="#7c9f70"/>
-<path d="M10 13Q5 7 10 1Q15 6 10 13" fill="#d98d47"/>
-</g>
-<text x="58" y="35" font-family="Georgia,serif" font-size="24" fill="#153f35">Contribution calendar</text>
-<text x="856" y="33" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#425f54">30 Dec 2025 – 29 Dec 2026</text>
-<g font-family="Arial,sans-serif" font-size="14" fill="#425f54">
-<text x="26" y="66">Daily level</text>
-<rect x="108" y="54" width="13" height="13" rx="3" fill="#dce5d4"/><text x="125" y="66">0</text>
-<rect x="146" y="54" width="13" height="13" rx="3" fill="#aac998"/><text x="163" y="66">1</text>
-<rect x="184" y="54" width="13" height="13" rx="3" fill="#6fa77a"/><text x="201" y="66">2</text>
-<rect x="222" y="54" width="13" height="13" rx="3" fill="#36795e"/><text x="239" y="66">3</text>
-<rect x="260" y="54" width="13" height="13" rx="3" fill="#134d42"/><text x="277" y="66">4</text>
-<g><title>2026-01-04: level 0</title><path fill="#c1d1bb" d="M104 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M111 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M104 113l7 -4 6 4 -6 4Z"/></g>
-<text x="82" y="232" text-anchor="middle">Jan</text>
-<g><title>2026-01-11: level 0</title><path fill="#c1d1bb" d="M118 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M125 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M118 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-18: level 0</title><path fill="#c1d1bb" d="M132 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M139 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M132 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-25: level 0</title><path fill="#c1d1bb" d="M146 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M153 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M146 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-01: level 0</title><path fill="#c1d1bb" d="M160 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M167 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M160 113l7 -4 6 4 -6 4Z"/></g>
-<text x="138" y="232" text-anchor="middle">Feb</text>
-<g><title>2026-02-08: level 0</title><path fill="#c1d1bb" d="M174 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M181 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M174 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-15: level 0</title><path fill="#c1d1bb" d="M188 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M195 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M188 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-22: level 0</title><path fill="#c1d1bb" d="M202 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M209 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M202 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-01: level 0</title><path fill="#c1d1bb" d="M216 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M223 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M216 113l7 -4 6 4 -6 4Z"/></g>
-<text x="194" y="232" text-anchor="middle">Mar</text>
-<g><title>2026-03-08: level 0</title><path fill="#c1d1bb" d="M230 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M237 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M230 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-15: level 0</title><path fill="#c1d1bb" d="M244 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M251 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M244 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-22: level 0</title><path fill="#c1d1bb" d="M258 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M265 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M258 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-29: level 0</title><path fill="#c1d1bb" d="M272 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M279 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M272 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-05: level 0</title><path fill="#c1d1bb" d="M286 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M293 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M286 113l7 -4 6 4 -6 4Z"/></g>
-<text x="264" y="232" text-anchor="middle">Apr</text>
-<g><title>2026-04-12: level 0</title><path fill="#c1d1bb" d="M300 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M307 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M300 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-19: level 0</title><path fill="#c1d1bb" d="M314 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M321 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M314 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-26: level 0</title><path fill="#c1d1bb" d="M328 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M335 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M328 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-03: level 0</title><path fill="#c1d1bb" d="M342 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M349 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M342 113l7 -4 6 4 -6 4Z"/></g>
-<text x="320" y="232" text-anchor="middle">May</text>
-<g><title>2026-05-10: level 0</title><path fill="#c1d1bb" d="M356 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M363 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M356 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-17: level 0</title><path fill="#c1d1bb" d="M370 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M377 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M370 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-24: level 0</title><path fill="#c1d1bb" d="M384 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M391 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M384 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-31: level 0</title><path fill="#c1d1bb" d="M398 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M405 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M398 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-07: level 0</title><path fill="#c1d1bb" d="M412 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M419 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M412 113l7 -4 6 4 -6 4Z"/></g>
-<text x="390" y="232" text-anchor="middle">Jun</text>
-<g><title>2026-06-14: level 0</title><path fill="#c1d1bb" d="M426 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M433 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M426 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-21: level 0</title><path fill="#c1d1bb" d="M440 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M447 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M440 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-28: level 0</title><path fill="#c1d1bb" d="M454 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M461 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M454 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-05: level 0</title><path fill="#c1d1bb" d="M468 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M475 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M468 113l7 -4 6 4 -6 4Z"/></g>
-<text x="446" y="232" text-anchor="middle">Jul</text>
-<g><title>2026-07-12: level 0</title><path fill="#c1d1bb" d="M482 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M489 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M482 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-19: level 0</title><path fill="#c1d1bb" d="M496 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M503 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M496 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-26: level 0</title><path fill="#c1d1bb" d="M510 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M517 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M510 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-02: level 0</title><path fill="#c1d1bb" d="M524 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M531 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M524 113l7 -4 6 4 -6 4Z"/></g>
-<text x="502" y="232" text-anchor="middle">Aug</text>
-<g><title>2026-08-09: level 0</title><path fill="#c1d1bb" d="M538 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M545 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M538 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-16: level 0</title><path fill="#c1d1bb" d="M552 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M559 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M552 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-23: level 0</title><path fill="#c1d1bb" d="M566 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M573 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M566 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-30: level 0</title><path fill="#c1d1bb" d="M580 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M587 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M580 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-06: level 0</title><path fill="#c1d1bb" d="M594 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M601 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M594 113l7 -4 6 4 -6 4Z"/></g>
-<text x="572" y="232" text-anchor="middle">Sep</text>
-<g><title>2026-09-13: level 0</title><path fill="#c1d1bb" d="M608 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M615 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M608 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-20: level 0</title><path fill="#c1d1bb" d="M622 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M629 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M622 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-27: level 0</title><path fill="#c1d1bb" d="M636 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M643 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M636 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-04: level 0</title><path fill="#c1d1bb" d="M650 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M657 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M650 113l7 -4 6 4 -6 4Z"/></g>
-<text x="628" y="232" text-anchor="middle">Oct</text>
-<g><title>2026-10-11: level 0</title><path fill="#c1d1bb" d="M664 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M671 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M664 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-18: level 0</title><path fill="#c1d1bb" d="M678 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M685 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M678 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-25: level 0</title><path fill="#c1d1bb" d="M692 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M699 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M692 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-01: level 0</title><path fill="#c1d1bb" d="M706 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M713 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M706 113l7 -4 6 4 -6 4Z"/></g>
-<text x="684" y="232" text-anchor="middle">Nov</text>
-<g><title>2026-11-08: level 0</title><path fill="#c1d1bb" d="M720 113l7 4V119l-7 -4Z"/><path fill="#afc2aa" d="M727 117l6 -4V115l-6 4Z"/><path fill="#dce5d4" d="M720 113l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-15: level 1</title><path fill="#80a679" d="M734 104l7 4V119l-7 -4Z"/><path fill="#618963" d="M741 108l6 -4V115l-6 4Z"/><path fill="#aac998" d="M734 104l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-22: level 1</title><path fill="#80a679" d="M748 104l7 4V119l-7 -4Z"/><path fill="#618963" d="M755 108l6 -4V115l-6 4Z"/><path fill="#aac998" d="M748 104l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-29: level 2</title><path fill="#528e67" d="M762 95l7 4V119l-7 -4Z"/><path fill="#3f7556" d="M769 99l6 -4V115l-6 4Z"/><path fill="#6fa77a" d="M762 95l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-06: level 3</title><path fill="#23614a" d="M776 86l7 4V119l-7 -4Z"/><path fill="#184e41" d="M783 90l6 -4V115l-6 4Z"/><path fill="#36795e" d="M776 86l7 -4 6 4 -6 4Z"/></g>
-<text x="754" y="232" text-anchor="middle">Dec</text>
-<g><title>2026-12-13: level 2</title><path fill="#528e67" d="M790 95l7 4V119l-7 -4Z"/><path fill="#3f7556" d="M797 99l6 -4V115l-6 4Z"/><path fill="#6fa77a" d="M790 95l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-20: level 2</title><path fill="#528e67" d="M804 95l7 4V119l-7 -4Z"/><path fill="#3f7556" d="M811 99l6 -4V115l-6 4Z"/><path fill="#6fa77a" d="M804 95l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-27: level 2</title><path fill="#528e67" d="M818 95l7 4V119l-7 -4Z"/><path fill="#3f7556" d="M825 99l6 -4V115l-6 4Z"/><path fill="#6fa77a" d="M818 95l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-05: level 0</title><path fill="#c1d1bb" d="M97 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M104 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M97 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-12: level 0</title><path fill="#c1d1bb" d="M111 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M118 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M111 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-19: level 0</title><path fill="#c1d1bb" d="M125 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M132 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M125 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-26: level 0</title><path fill="#c1d1bb" d="M139 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M146 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M139 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-02: level 0</title><path fill="#c1d1bb" d="M153 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M160 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M153 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-09: level 0</title><path fill="#c1d1bb" d="M167 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M174 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M167 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-16: level 0</title><path fill="#c1d1bb" d="M181 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M188 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M181 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-23: level 0</title><path fill="#c1d1bb" d="M195 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M202 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M195 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-02: level 0</title><path fill="#c1d1bb" d="M209 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M216 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M209 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-09: level 0</title><path fill="#c1d1bb" d="M223 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M230 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M223 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-16: level 0</title><path fill="#c1d1bb" d="M237 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M244 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M237 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-23: level 0</title><path fill="#c1d1bb" d="M251 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M258 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M251 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-30: level 0</title><path fill="#c1d1bb" d="M265 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M272 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M265 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-06: level 0</title><path fill="#c1d1bb" d="M279 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M286 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M279 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-13: level 0</title><path fill="#c1d1bb" d="M293 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M300 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M293 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-20: level 0</title><path fill="#c1d1bb" d="M307 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M314 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M307 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-27: level 0</title><path fill="#c1d1bb" d="M321 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M328 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M321 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-04: level 0</title><path fill="#c1d1bb" d="M335 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M342 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M335 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-11: level 0</title><path fill="#c1d1bb" d="M349 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M356 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M349 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-18: level 0</title><path fill="#c1d1bb" d="M363 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M370 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M363 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-25: level 0</title><path fill="#c1d1bb" d="M377 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M384 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M377 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-01: level 0</title><path fill="#c1d1bb" d="M391 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M398 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M391 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-08: level 0</title><path fill="#c1d1bb" d="M405 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M412 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M405 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-15: level 0</title><path fill="#c1d1bb" d="M419 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M426 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M419 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-22: level 0</title><path fill="#c1d1bb" d="M433 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M440 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M433 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-29: level 0</title><path fill="#c1d1bb" d="M447 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M454 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M447 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-06: level 0</title><path fill="#c1d1bb" d="M461 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M468 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M461 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-13: level 0</title><path fill="#c1d1bb" d="M475 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M482 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M475 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-20: level 0</title><path fill="#c1d1bb" d="M489 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M496 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M489 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-27: level 0</title><path fill="#c1d1bb" d="M503 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M510 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M503 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-03: level 0</title><path fill="#c1d1bb" d="M517 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M524 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M517 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-10: level 0</title><path fill="#c1d1bb" d="M531 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M538 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M531 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-17: level 0</title><path fill="#c1d1bb" d="M545 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M552 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M545 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-24: level 0</title><path fill="#c1d1bb" d="M559 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M566 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M559 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-31: level 0</title><path fill="#c1d1bb" d="M573 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M580 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M573 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-07: level 0</title><path fill="#c1d1bb" d="M587 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M594 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M587 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-14: level 0</title><path fill="#c1d1bb" d="M601 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M608 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M601 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-21: level 0</title><path fill="#c1d1bb" d="M615 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M622 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M615 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-28: level 0</title><path fill="#c1d1bb" d="M629 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M636 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M629 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-05: level 0</title><path fill="#c1d1bb" d="M643 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M650 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M643 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-12: level 0</title><path fill="#c1d1bb" d="M657 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M664 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M657 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-19: level 0</title><path fill="#c1d1bb" d="M671 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M678 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M671 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-26: level 0</title><path fill="#c1d1bb" d="M685 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M692 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M685 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-02: level 0</title><path fill="#c1d1bb" d="M699 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M706 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M699 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-09: level 0</title><path fill="#c1d1bb" d="M713 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M720 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M713 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-16: level 0</title><path fill="#c1d1bb" d="M727 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M734 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M727 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-23: level 0</title><path fill="#c1d1bb" d="M741 128l7 4V134l-7 -4Z"/><path fill="#afc2aa" d="M748 132l6 -4V130l-6 4Z"/><path fill="#dce5d4" d="M741 128l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-30: level 2</title><path fill="#528e67" d="M755 110l7 4V134l-7 -4Z"/><path fill="#3f7556" d="M762 114l6 -4V130l-6 4Z"/><path fill="#6fa77a" d="M755 110l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-07: level 4</title><path fill="#0e3e32" d="M769 92l7 4V134l-7 -4Z"/><path fill="#0c332b" d="M776 96l6 -4V130l-6 4Z"/><path fill="#134d42" d="M769 92l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-14: level 2</title><path fill="#528e67" d="M783 110l7 4V134l-7 -4Z"/><path fill="#3f7556" d="M790 114l6 -4V130l-6 4Z"/><path fill="#6fa77a" d="M783 110l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-21: level 3</title><path fill="#23614a" d="M797 101l7 4V134l-7 -4Z"/><path fill="#184e41" d="M804 105l6 -4V130l-6 4Z"/><path fill="#36795e" d="M797 101l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-28: level 2</title><path fill="#528e67" d="M811 110l7 4V134l-7 -4Z"/><path fill="#3f7556" d="M818 114l6 -4V130l-6 4Z"/><path fill="#6fa77a" d="M811 110l7 -4 6 4 -6 4Z"/></g>
-<g><title>2025-12-30: level 0</title><path fill="#c1d1bb" d="M76 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M83 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M76 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-06: level 0</title><path fill="#c1d1bb" d="M90 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M97 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M90 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-13: level 0</title><path fill="#c1d1bb" d="M104 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M111 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M104 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-20: level 0</title><path fill="#c1d1bb" d="M118 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M125 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M118 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-27: level 0</title><path fill="#c1d1bb" d="M132 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M139 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M132 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-03: level 0</title><path fill="#c1d1bb" d="M146 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M153 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M146 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-10: level 0</title><path fill="#c1d1bb" d="M160 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M167 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M160 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-17: level 0</title><path fill="#c1d1bb" d="M174 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M181 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M174 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-24: level 0</title><path fill="#c1d1bb" d="M188 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M195 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M188 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-03: level 0</title><path fill="#c1d1bb" d="M202 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M209 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M202 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-10: level 0</title><path fill="#c1d1bb" d="M216 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M223 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M216 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-17: level 0</title><path fill="#c1d1bb" d="M230 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M237 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M230 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-24: level 0</title><path fill="#c1d1bb" d="M244 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M251 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M244 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-31: level 0</title><path fill="#c1d1bb" d="M258 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M265 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M258 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-07: level 0</title><path fill="#c1d1bb" d="M272 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M279 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M272 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-14: level 0</title><path fill="#c1d1bb" d="M286 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M293 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M286 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-21: level 0</title><path fill="#c1d1bb" d="M300 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M307 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M300 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-28: level 0</title><path fill="#c1d1bb" d="M314 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M321 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M314 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-05: level 0</title><path fill="#c1d1bb" d="M328 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M335 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M328 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-12: level 0</title><path fill="#c1d1bb" d="M342 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M349 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M342 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-19: level 0</title><path fill="#c1d1bb" d="M356 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M363 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M356 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-26: level 0</title><path fill="#c1d1bb" d="M370 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M377 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M370 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-02: level 0</title><path fill="#c1d1bb" d="M384 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M391 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M384 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-09: level 0</title><path fill="#c1d1bb" d="M398 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M405 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M398 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-16: level 0</title><path fill="#c1d1bb" d="M412 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M419 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M412 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-23: level 0</title><path fill="#c1d1bb" d="M426 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M433 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M426 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-30: level 0</title><path fill="#c1d1bb" d="M440 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M447 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M440 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-07: level 0</title><path fill="#c1d1bb" d="M454 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M461 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M454 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-14: level 0</title><path fill="#c1d1bb" d="M468 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M475 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M468 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-21: level 0</title><path fill="#c1d1bb" d="M482 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M489 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M482 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-28: level 0</title><path fill="#c1d1bb" d="M496 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M503 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M496 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-04: level 0</title><path fill="#c1d1bb" d="M510 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M517 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M510 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-11: level 0</title><path fill="#c1d1bb" d="M524 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M531 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M524 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-18: level 0</title><path fill="#c1d1bb" d="M538 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M545 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M538 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-25: level 0</title><path fill="#c1d1bb" d="M552 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M559 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M552 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-01: level 0</title><path fill="#c1d1bb" d="M566 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M573 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M566 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-08: level 0</title><path fill="#c1d1bb" d="M580 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M587 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M580 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-15: level 0</title><path fill="#c1d1bb" d="M594 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M601 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M594 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-22: level 0</title><path fill="#c1d1bb" d="M608 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M615 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M608 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-29: level 0</title><path fill="#c1d1bb" d="M622 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M629 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M622 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-06: level 0</title><path fill="#c1d1bb" d="M636 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M643 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M636 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-13: level 0</title><path fill="#c1d1bb" d="M650 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M657 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M650 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-20: level 0</title><path fill="#c1d1bb" d="M664 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M671 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M664 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-27: level 0</title><path fill="#c1d1bb" d="M678 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M685 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M678 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-03: level 0</title><path fill="#c1d1bb" d="M692 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M699 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M692 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-10: level 0</title><path fill="#c1d1bb" d="M706 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M713 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M706 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-17: level 0</title><path fill="#c1d1bb" d="M720 143l7 4V149l-7 -4Z"/><path fill="#afc2aa" d="M727 147l6 -4V145l-6 4Z"/><path fill="#dce5d4" d="M720 143l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-24: level 4</title><path fill="#0e3e32" d="M734 107l7 4V149l-7 -4Z"/><path fill="#0c332b" d="M741 111l6 -4V145l-6 4Z"/><path fill="#134d42" d="M734 107l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-01: level 2</title><path fill="#528e67" d="M748 125l7 4V149l-7 -4Z"/><path fill="#3f7556" d="M755 129l6 -4V145l-6 4Z"/><path fill="#6fa77a" d="M748 125l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-08: level 3</title><path fill="#23614a" d="M762 116l7 4V149l-7 -4Z"/><path fill="#184e41" d="M769 120l6 -4V145l-6 4Z"/><path fill="#36795e" d="M762 116l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-15: level 1</title><path fill="#80a679" d="M776 134l7 4V149l-7 -4Z"/><path fill="#618963" d="M783 138l6 -4V145l-6 4Z"/><path fill="#aac998" d="M776 134l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-22: level 2</title><path fill="#528e67" d="M790 125l7 4V149l-7 -4Z"/><path fill="#3f7556" d="M797 129l6 -4V145l-6 4Z"/><path fill="#6fa77a" d="M790 125l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-29: level 1</title><path fill="#80a679" d="M804 134l7 4V149l-7 -4Z"/><path fill="#618963" d="M811 138l6 -4V145l-6 4Z"/><path fill="#aac998" d="M804 134l7 -4 6 4 -6 4Z"/></g>
-<g><title>2025-12-31: level 0</title><path fill="#c1d1bb" d="M69 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M76 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M69 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-07: level 0</title><path fill="#c1d1bb" d="M83 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M90 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M83 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-14: level 0</title><path fill="#c1d1bb" d="M97 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M104 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M97 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-21: level 0</title><path fill="#c1d1bb" d="M111 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M118 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M111 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-28: level 0</title><path fill="#c1d1bb" d="M125 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M132 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M125 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-04: level 0</title><path fill="#c1d1bb" d="M139 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M146 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M139 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-11: level 0</title><path fill="#c1d1bb" d="M153 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M160 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M153 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-18: level 0</title><path fill="#c1d1bb" d="M167 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M174 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M167 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-25: level 0</title><path fill="#c1d1bb" d="M181 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M188 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M181 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-04: level 0</title><path fill="#c1d1bb" d="M195 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M202 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M195 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-11: level 0</title><path fill="#c1d1bb" d="M209 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M216 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M209 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-18: level 0</title><path fill="#c1d1bb" d="M223 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M230 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M223 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-25: level 0</title><path fill="#c1d1bb" d="M237 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M244 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M237 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-01: level 0</title><path fill="#c1d1bb" d="M251 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M258 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M251 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-08: level 0</title><path fill="#c1d1bb" d="M265 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M272 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M265 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-15: level 0</title><path fill="#c1d1bb" d="M279 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M286 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M279 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-22: level 0</title><path fill="#c1d1bb" d="M293 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M300 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M293 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-29: level 0</title><path fill="#c1d1bb" d="M307 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M314 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M307 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-06: level 0</title><path fill="#c1d1bb" d="M321 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M328 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M321 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-13: level 0</title><path fill="#c1d1bb" d="M335 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M342 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M335 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-20: level 0</title><path fill="#c1d1bb" d="M349 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M356 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M349 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-27: level 0</title><path fill="#c1d1bb" d="M363 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M370 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M363 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-03: level 0</title><path fill="#c1d1bb" d="M377 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M384 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M377 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-10: level 0</title><path fill="#c1d1bb" d="M391 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M398 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M391 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-17: level 0</title><path fill="#c1d1bb" d="M405 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M412 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M405 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-24: level 0</title><path fill="#c1d1bb" d="M419 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M426 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M419 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-01: level 0</title><path fill="#c1d1bb" d="M433 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M440 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M433 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-08: level 0</title><path fill="#c1d1bb" d="M447 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M454 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M447 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-15: level 0</title><path fill="#c1d1bb" d="M461 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M468 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M461 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-22: level 0</title><path fill="#c1d1bb" d="M475 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M482 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M475 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-29: level 0</title><path fill="#c1d1bb" d="M489 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M496 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M489 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-05: level 0</title><path fill="#c1d1bb" d="M503 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M510 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M503 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-12: level 0</title><path fill="#c1d1bb" d="M517 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M524 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M517 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-19: level 0</title><path fill="#c1d1bb" d="M531 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M538 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M531 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-26: level 0</title><path fill="#c1d1bb" d="M545 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M552 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M545 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-02: level 1</title><path fill="#80a679" d="M559 149l7 4V164l-7 -4Z"/><path fill="#618963" d="M566 153l6 -4V160l-6 4Z"/><path fill="#aac998" d="M559 149l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-09: level 0</title><path fill="#c1d1bb" d="M573 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M580 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M573 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-16: level 0</title><path fill="#c1d1bb" d="M587 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M594 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M587 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-23: level 0</title><path fill="#c1d1bb" d="M601 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M608 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M601 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-30: level 0</title><path fill="#c1d1bb" d="M615 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M622 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M615 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-07: level 0</title><path fill="#c1d1bb" d="M629 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M636 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M629 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-14: level 0</title><path fill="#c1d1bb" d="M643 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M650 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M643 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-21: level 0</title><path fill="#c1d1bb" d="M657 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M664 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M657 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-28: level 0</title><path fill="#c1d1bb" d="M671 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M678 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M671 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-04: level 0</title><path fill="#c1d1bb" d="M685 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M692 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M685 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-11: level 0</title><path fill="#c1d1bb" d="M699 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M706 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M699 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-18: level 0</title><path fill="#c1d1bb" d="M713 158l7 4V164l-7 -4Z"/><path fill="#afc2aa" d="M720 162l6 -4V160l-6 4Z"/><path fill="#dce5d4" d="M713 158l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-25: level 1</title><path fill="#80a679" d="M727 149l7 4V164l-7 -4Z"/><path fill="#618963" d="M734 153l6 -4V160l-6 4Z"/><path fill="#aac998" d="M727 149l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-02: level 3</title><path fill="#23614a" d="M741 131l7 4V164l-7 -4Z"/><path fill="#184e41" d="M748 135l6 -4V160l-6 4Z"/><path fill="#36795e" d="M741 131l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-09: level 2</title><path fill="#528e67" d="M755 140l7 4V164l-7 -4Z"/><path fill="#3f7556" d="M762 144l6 -4V160l-6 4Z"/><path fill="#6fa77a" d="M755 140l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-16: level 2</title><path fill="#528e67" d="M769 140l7 4V164l-7 -4Z"/><path fill="#3f7556" d="M776 144l6 -4V160l-6 4Z"/><path fill="#6fa77a" d="M769 140l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-23: level 3</title><path fill="#23614a" d="M783 131l7 4V164l-7 -4Z"/><path fill="#184e41" d="M790 135l6 -4V160l-6 4Z"/><path fill="#36795e" d="M783 131l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-01: level 0</title><path fill="#c1d1bb" d="M62 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M69 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M62 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-08: level 0</title><path fill="#c1d1bb" d="M76 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M83 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M76 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-15: level 0</title><path fill="#c1d1bb" d="M90 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M97 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M90 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-22: level 0</title><path fill="#c1d1bb" d="M104 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M111 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M104 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-29: level 0</title><path fill="#c1d1bb" d="M118 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M125 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M118 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-05: level 0</title><path fill="#c1d1bb" d="M132 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M139 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M132 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-12: level 0</title><path fill="#c1d1bb" d="M146 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M153 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M146 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-19: level 0</title><path fill="#c1d1bb" d="M160 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M167 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M160 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-26: level 0</title><path fill="#c1d1bb" d="M174 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M181 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M174 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-05: level 0</title><path fill="#c1d1bb" d="M188 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M195 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M188 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-12: level 0</title><path fill="#c1d1bb" d="M202 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M209 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M202 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-19: level 0</title><path fill="#c1d1bb" d="M216 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M223 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M216 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-26: level 0</title><path fill="#c1d1bb" d="M230 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M237 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M230 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-02: level 0</title><path fill="#c1d1bb" d="M244 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M251 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M244 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-09: level 0</title><path fill="#c1d1bb" d="M258 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M265 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M258 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-16: level 0</title><path fill="#c1d1bb" d="M272 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M279 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M272 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-23: level 0</title><path fill="#c1d1bb" d="M286 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M293 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M286 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-30: level 0</title><path fill="#c1d1bb" d="M300 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M307 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M300 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-07: level 0</title><path fill="#c1d1bb" d="M314 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M321 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M314 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-14: level 0</title><path fill="#c1d1bb" d="M328 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M335 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M328 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-21: level 0</title><path fill="#c1d1bb" d="M342 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M349 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M342 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-28: level 0</title><path fill="#c1d1bb" d="M356 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M363 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M356 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-04: level 0</title><path fill="#c1d1bb" d="M370 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M377 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M370 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-11: level 0</title><path fill="#c1d1bb" d="M384 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M391 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M384 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-18: level 0</title><path fill="#c1d1bb" d="M398 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M405 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M398 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-25: level 0</title><path fill="#c1d1bb" d="M412 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M419 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M412 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-02: level 0</title><path fill="#c1d1bb" d="M426 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M433 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M426 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-09: level 0</title><path fill="#c1d1bb" d="M440 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M447 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M440 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-16: level 0</title><path fill="#c1d1bb" d="M454 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M461 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M454 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-23: level 0</title><path fill="#c1d1bb" d="M468 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M475 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M468 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-30: level 0</title><path fill="#c1d1bb" d="M482 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M489 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M482 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-06: level 0</title><path fill="#c1d1bb" d="M496 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M503 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M496 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-13: level 0</title><path fill="#c1d1bb" d="M510 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M517 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M510 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-20: level 0</title><path fill="#c1d1bb" d="M524 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M531 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M524 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-27: level 0</title><path fill="#c1d1bb" d="M538 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M545 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M538 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-03: level 0</title><path fill="#c1d1bb" d="M552 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M559 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M552 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-10: level 0</title><path fill="#c1d1bb" d="M566 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M573 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M566 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-17: level 0</title><path fill="#c1d1bb" d="M580 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M587 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M580 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-24: level 0</title><path fill="#c1d1bb" d="M594 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M601 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M594 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-01: level 0</title><path fill="#c1d1bb" d="M608 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M615 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M608 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-08: level 0</title><path fill="#c1d1bb" d="M622 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M629 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M622 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-15: level 0</title><path fill="#c1d1bb" d="M636 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M643 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M636 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-22: level 0</title><path fill="#c1d1bb" d="M650 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M657 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M650 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-29: level 0</title><path fill="#c1d1bb" d="M664 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M671 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M664 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-05: level 0</title><path fill="#c1d1bb" d="M678 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M685 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M678 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-12: level 0</title><path fill="#c1d1bb" d="M692 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M699 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M692 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-19: level 0</title><path fill="#c1d1bb" d="M706 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M713 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M706 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-26: level 2</title><path fill="#528e67" d="M720 155l7 4V179l-7 -4Z"/><path fill="#3f7556" d="M727 159l6 -4V175l-6 4Z"/><path fill="#6fa77a" d="M720 155l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-03: level 4</title><path fill="#0e3e32" d="M734 137l7 4V179l-7 -4Z"/><path fill="#0c332b" d="M741 141l6 -4V175l-6 4Z"/><path fill="#134d42" d="M734 137l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-10: level 0</title><path fill="#c1d1bb" d="M748 173l7 4V179l-7 -4Z"/><path fill="#afc2aa" d="M755 177l6 -4V175l-6 4Z"/><path fill="#dce5d4" d="M748 173l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-17: level 2</title><path fill="#528e67" d="M762 155l7 4V179l-7 -4Z"/><path fill="#3f7556" d="M769 159l6 -4V175l-6 4Z"/><path fill="#6fa77a" d="M762 155l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-24: level 2</title><path fill="#528e67" d="M776 155l7 4V179l-7 -4Z"/><path fill="#3f7556" d="M783 159l6 -4V175l-6 4Z"/><path fill="#6fa77a" d="M776 155l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-02: level 0</title><path fill="#c1d1bb" d="M55 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M62 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M55 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-09: level 0</title><path fill="#c1d1bb" d="M69 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M76 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M69 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-16: level 0</title><path fill="#c1d1bb" d="M83 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M90 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M83 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-23: level 0</title><path fill="#c1d1bb" d="M97 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M104 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M97 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-30: level 0</title><path fill="#c1d1bb" d="M111 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M118 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M111 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-06: level 0</title><path fill="#c1d1bb" d="M125 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M132 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M125 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-13: level 0</title><path fill="#c1d1bb" d="M139 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M146 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M139 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-20: level 0</title><path fill="#c1d1bb" d="M153 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M160 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M153 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-27: level 1</title><path fill="#80a679" d="M167 179l7 4V194l-7 -4Z"/><path fill="#618963" d="M174 183l6 -4V190l-6 4Z"/><path fill="#aac998" d="M167 179l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-06: level 0</title><path fill="#c1d1bb" d="M181 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M188 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M181 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-13: level 0</title><path fill="#c1d1bb" d="M195 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M202 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M195 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-20: level 0</title><path fill="#c1d1bb" d="M209 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M216 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M209 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-27: level 0</title><path fill="#c1d1bb" d="M223 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M230 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M223 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-03: level 0</title><path fill="#c1d1bb" d="M237 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M244 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M237 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-10: level 0</title><path fill="#c1d1bb" d="M251 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M258 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M251 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-17: level 0</title><path fill="#c1d1bb" d="M265 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M272 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M265 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-24: level 0</title><path fill="#c1d1bb" d="M279 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M286 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M279 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-01: level 0</title><path fill="#c1d1bb" d="M293 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M300 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M293 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-08: level 0</title><path fill="#c1d1bb" d="M307 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M314 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M307 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-15: level 0</title><path fill="#c1d1bb" d="M321 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M328 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M321 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-22: level 0</title><path fill="#c1d1bb" d="M335 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M342 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M335 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-29: level 0</title><path fill="#c1d1bb" d="M349 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M356 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M349 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-05: level 0</title><path fill="#c1d1bb" d="M363 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M370 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M363 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-12: level 0</title><path fill="#c1d1bb" d="M377 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M384 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M377 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-19: level 0</title><path fill="#c1d1bb" d="M391 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M398 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M391 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-26: level 0</title><path fill="#c1d1bb" d="M405 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M412 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M405 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-03: level 0</title><path fill="#c1d1bb" d="M419 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M426 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M419 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-10: level 0</title><path fill="#c1d1bb" d="M433 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M440 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M433 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-17: level 0</title><path fill="#c1d1bb" d="M447 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M454 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M447 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-24: level 0</title><path fill="#c1d1bb" d="M461 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M468 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M461 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-31: level 0</title><path fill="#c1d1bb" d="M475 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M482 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M475 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-07: level 0</title><path fill="#c1d1bb" d="M489 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M496 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M489 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-14: level 0</title><path fill="#c1d1bb" d="M503 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M510 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M503 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-21: level 0</title><path fill="#c1d1bb" d="M517 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M524 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M517 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-28: level 0</title><path fill="#c1d1bb" d="M531 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M538 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M531 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-04: level 0</title><path fill="#c1d1bb" d="M545 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M552 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M545 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-11: level 0</title><path fill="#c1d1bb" d="M559 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M566 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M559 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-18: level 0</title><path fill="#c1d1bb" d="M573 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M580 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M573 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-25: level 0</title><path fill="#c1d1bb" d="M587 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M594 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M587 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-02: level 0</title><path fill="#c1d1bb" d="M601 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M608 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M601 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-09: level 1</title><path fill="#80a679" d="M615 179l7 4V194l-7 -4Z"/><path fill="#618963" d="M622 183l6 -4V190l-6 4Z"/><path fill="#aac998" d="M615 179l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-16: level 0</title><path fill="#c1d1bb" d="M629 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M636 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M629 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-23: level 0</title><path fill="#c1d1bb" d="M643 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M650 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M643 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-30: level 0</title><path fill="#c1d1bb" d="M657 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M664 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M657 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-06: level 0</title><path fill="#c1d1bb" d="M671 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M678 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M671 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-13: level 0</title><path fill="#c1d1bb" d="M685 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M692 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M685 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-20: level 0</title><path fill="#c1d1bb" d="M699 188l7 4V194l-7 -4Z"/><path fill="#afc2aa" d="M706 192l6 -4V190l-6 4Z"/><path fill="#dce5d4" d="M699 188l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-27: level 3</title><path fill="#23614a" d="M713 161l7 4V194l-7 -4Z"/><path fill="#184e41" d="M720 165l6 -4V190l-6 4Z"/><path fill="#36795e" d="M713 161l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-04: level 2</title><path fill="#528e67" d="M727 170l7 4V194l-7 -4Z"/><path fill="#3f7556" d="M734 174l6 -4V190l-6 4Z"/><path fill="#6fa77a" d="M727 170l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-11: level 2</title><path fill="#528e67" d="M741 170l7 4V194l-7 -4Z"/><path fill="#3f7556" d="M748 174l6 -4V190l-6 4Z"/><path fill="#6fa77a" d="M741 170l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-18: level 2</title><path fill="#528e67" d="M755 170l7 4V194l-7 -4Z"/><path fill="#3f7556" d="M762 174l6 -4V190l-6 4Z"/><path fill="#6fa77a" d="M755 170l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-25: level 2</title><path fill="#528e67" d="M769 170l7 4V194l-7 -4Z"/><path fill="#3f7556" d="M776 174l6 -4V190l-6 4Z"/><path fill="#6fa77a" d="M769 170l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-03: level 0</title><path fill="#c1d1bb" d="M48 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M55 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M48 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-10: level 0</title><path fill="#c1d1bb" d="M62 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M69 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M62 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-17: level 0</title><path fill="#c1d1bb" d="M76 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M83 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M76 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-24: level 0</title><path fill="#c1d1bb" d="M90 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M97 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M90 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-01-31: level 0</title><path fill="#c1d1bb" d="M104 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M111 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M104 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-07: level 0</title><path fill="#c1d1bb" d="M118 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M125 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M118 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-14: level 0</title><path fill="#c1d1bb" d="M132 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M139 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M132 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-21: level 0</title><path fill="#c1d1bb" d="M146 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M153 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M146 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-02-28: level 0</title><path fill="#c1d1bb" d="M160 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M167 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M160 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-07: level 0</title><path fill="#c1d1bb" d="M174 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M181 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M174 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-14: level 0</title><path fill="#c1d1bb" d="M188 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M195 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M188 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-21: level 0</title><path fill="#c1d1bb" d="M202 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M209 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M202 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-03-28: level 0</title><path fill="#c1d1bb" d="M216 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M223 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M216 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-04: level 0</title><path fill="#c1d1bb" d="M230 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M237 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M230 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-11: level 0</title><path fill="#c1d1bb" d="M244 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M251 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M244 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-18: level 0</title><path fill="#c1d1bb" d="M258 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M265 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M258 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-04-25: level 0</title><path fill="#c1d1bb" d="M272 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M279 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M272 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-02: level 0</title><path fill="#c1d1bb" d="M286 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M293 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M286 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-09: level 0</title><path fill="#c1d1bb" d="M300 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M307 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M300 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-16: level 0</title><path fill="#c1d1bb" d="M314 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M321 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M314 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-23: level 0</title><path fill="#c1d1bb" d="M328 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M335 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M328 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-05-30: level 0</title><path fill="#c1d1bb" d="M342 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M349 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M342 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-06: level 0</title><path fill="#c1d1bb" d="M356 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M363 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M356 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-13: level 0</title><path fill="#c1d1bb" d="M370 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M377 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M370 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-20: level 0</title><path fill="#c1d1bb" d="M384 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M391 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M384 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-06-27: level 0</title><path fill="#c1d1bb" d="M398 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M405 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M398 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-04: level 0</title><path fill="#c1d1bb" d="M412 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M419 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M412 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-11: level 0</title><path fill="#c1d1bb" d="M426 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M433 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M426 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-18: level 0</title><path fill="#c1d1bb" d="M440 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M447 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M440 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-07-25: level 0</title><path fill="#c1d1bb" d="M454 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M461 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M454 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-01: level 0</title><path fill="#c1d1bb" d="M468 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M475 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M468 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-08: level 0</title><path fill="#c1d1bb" d="M482 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M489 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M482 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-15: level 0</title><path fill="#c1d1bb" d="M496 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M503 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M496 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-22: level 0</title><path fill="#c1d1bb" d="M510 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M517 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M510 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-08-29: level 0</title><path fill="#c1d1bb" d="M524 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M531 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M524 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-05: level 0</title><path fill="#c1d1bb" d="M538 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M545 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M538 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-12: level 0</title><path fill="#c1d1bb" d="M552 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M559 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M552 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-19: level 0</title><path fill="#c1d1bb" d="M566 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M573 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M566 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-09-26: level 0</title><path fill="#c1d1bb" d="M580 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M587 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M580 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-03: level 0</title><path fill="#c1d1bb" d="M594 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M601 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M594 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-10: level 1</title><path fill="#80a679" d="M608 194l7 4V209l-7 -4Z"/><path fill="#618963" d="M615 198l6 -4V205l-6 4Z"/><path fill="#aac998" d="M608 194l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-17: level 0</title><path fill="#c1d1bb" d="M622 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M629 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M622 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-24: level 0</title><path fill="#c1d1bb" d="M636 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M643 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M636 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-10-31: level 0</title><path fill="#c1d1bb" d="M650 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M657 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M650 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-07: level 0</title><path fill="#c1d1bb" d="M664 203l7 4V209l-7 -4Z"/><path fill="#afc2aa" d="M671 207l6 -4V205l-6 4Z"/><path fill="#dce5d4" d="M664 203l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-14: level 1</title><path fill="#80a679" d="M678 194l7 4V209l-7 -4Z"/><path fill="#618963" d="M685 198l6 -4V205l-6 4Z"/><path fill="#aac998" d="M678 194l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-21: level 1</title><path fill="#80a679" d="M692 194l7 4V209l-7 -4Z"/><path fill="#618963" d="M699 198l6 -4V205l-6 4Z"/><path fill="#aac998" d="M692 194l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-11-28: level 2</title><path fill="#528e67" d="M706 185l7 4V209l-7 -4Z"/><path fill="#3f7556" d="M713 189l6 -4V205l-6 4Z"/><path fill="#6fa77a" d="M706 185l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-05: level 3</title><path fill="#23614a" d="M720 176l7 4V209l-7 -4Z"/><path fill="#184e41" d="M727 180l6 -4V205l-6 4Z"/><path fill="#36795e" d="M720 176l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-12: level 1</title><path fill="#80a679" d="M734 194l7 4V209l-7 -4Z"/><path fill="#618963" d="M741 198l6 -4V205l-6 4Z"/><path fill="#aac998" d="M734 194l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-19: level 2</title><path fill="#528e67" d="M748 185l7 4V209l-7 -4Z"/><path fill="#3f7556" d="M755 189l6 -4V205l-6 4Z"/><path fill="#6fa77a" d="M748 185l7 -4 6 4 -6 4Z"/></g>
-<g><title>2026-12-26: level 2</title><path fill="#528e67" d="M762 185l7 4V209l-7 -4Z"/><path fill="#3f7556" d="M769 189l6 -4V205l-6 4Z"/><path fill="#6fa77a" d="M762 185l7 -4 6 4 -6 4Z"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="920" height="269" viewBox="0 0 920 269" role="img">
+<title>Contribution calendar</title><desc>Daily GitHub activity for @vijuu03 from 0 to 4, 30 Dec 2025 – 29 Dec 2026.</desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop offset="0" stop-color="#050316" stop-opacity="1"/><stop offset="0.333" stop-color="#11082c" stop-opacity="1"/><stop offset="0.667" stop-color="#221049" stop-opacity="1"/><stop offset="1" stop-color="#3d1059" stop-opacity="1"/></linearGradient><radialGradient id="horizon"><stop offset="0" stop-color="#5945f9" stop-opacity=".28"/><stop offset="0.5" stop-color="#5838ef" stop-opacity=".12"/><stop offset="1" stop-color="#6b3bef" stop-opacity="0"/></radialGradient><radialGradient id="violet"><stop offset="0" stop-color="#e531ff" stop-opacity=".24"/><stop offset="0.5" stop-color="#ca31fd" stop-opacity=".08"/><stop offset="1" stop-color="#dd46ff" stop-opacity="0"/></radialGradient><radialGradient id="moonlight"><stop offset="0" stop-color="#fff6b9" stop-opacity=".70"/><stop offset="0.333" stop-color="#ffdf92" stop-opacity=".31"/><stop offset="0.667" stop-color="#ffd9a1" stop-opacity=".09"/><stop offset="1" stop-color="#ffdda0" stop-opacity="0"/></radialGradient><linearGradient id="luna" x2="0" y2="1"><stop offset="0" stop-color="#ffffe6" stop-opacity="1"/><stop offset="0.5" stop-color="#fff4bf" stop-opacity="1"/><stop offset="1" stop-color="#ffdd92" stop-opacity="1"/></linearGradient><linearGradient id="west" x2="0" y2="1"><stop offset="0" stop-color="#211954" stop-opacity="1"/><stop offset="0.5" stop-color="#100d32" stop-opacity="1"/><stop offset="1" stop-color="#080820" stop-opacity="1"/></linearGradient><linearGradient id="east" x2="0" y2="1"><stop offset="0" stop-color="#151036" stop-opacity="1"/><stop offset="0.5" stop-color="#0b0925" stop-opacity="1"/><stop offset="1" stop-color="#06081e" stop-opacity="1"/></linearGradient><linearGradient id="comet"><stop offset="0" stop-color="#ebf9ff" stop-opacity="1"/><stop offset="1" stop-color="#afeaff" stop-opacity="0"/></linearGradient><filter id="glow" x="-80%" y="-150%" width="260%" height="400%"><feGaussianBlur stdDeviation="2.8"/></filter><clipPath id="bounds"><rect width="920" height="269" rx="20"/></clipPath></defs><style>
+@keyframes sparkle{0%,100%{opacity:.32}50%{opacity:1}}
+@keyframes shimmer{0%,100%{opacity:.65}50%{opacity:1}}
+@keyframes sweep{0%,66%{opacity:0;transform:translate(95px,-44px)}70%{opacity:.95}
+  81%,100%{opacity:0;transform:translate(-220px,101px)}}
+@keyframes drive{from{transform:translateX(-30px)}to{transform:translateX(980px)}}
+@keyframes rise{0%,36%,53%,100%{transform:scaleY(1)}42%{transform:scaleY(.08)}}
+@keyframes breathe{0%,100%{transform:scale(.96)}50%{transform:scale(1.05)}}
+@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.tw{animation:sparkle 3.6s ease-in-out infinite}
+.sh{animation:shimmer 5s ease-in-out infinite}
+.car{animation:drive 19s linear infinite}
+.bloom{animation:breathe 8s ease-in-out infinite}
+.orbit{animation:drift 9s ease-in-out infinite}
+.meteor{animation:sweep 12s linear infinite;opacity:0}
+.rise{animation:rise 20s cubic-bezier(.22,.8,.4,1) infinite backwards}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.car,.meteor{display:none}}
+</style>
+<g clip-path="url(#bounds)">
+<rect width="920" height="269" fill="url(#sky)"/>
+<ellipse cx="699.2" cy="244.79" rx="496.8" ry="188.3" fill="url(#horizon)"/>
+<ellipse cx="202.4" cy="269" rx="340.4" ry="131.81" fill="url(#violet)"/>
+<path d="M765 76l.6 2.4 2.4 .6 -2.4 .6 -.6 2.4 -.6 -2.4 -2.4 -.6 2.4 -.6Z" fill="#d9fbff" class="tw" style="animation-delay:-0s"/>
+<circle cx="882" cy="225" r="0.8" fill="#e2deff" opacity="0.3"/>
+<circle cx="483" cy="16" r="1.1" fill="#e2deff" opacity="0.76"/>
+<circle cx="779" cy="216" r="0.65" fill="#e2deff" opacity="0.56"/>
+<circle cx="313" cy="183" r="0.65" fill="#e2deff" opacity="0.76"/>
+<circle cx="253" cy="187" r="0.65" fill="#e2deff" opacity="0.76"/>
+<circle cx="752" cy="235" r="1.1" fill="#e2deff" opacity="0.56"/>
+<circle cx="884" cy="224" r="0.45" fill="#e2deff" opacity="0.42"/>
+<circle cx="164" cy="239" r="0.8" fill="#e2deff" opacity="0.42"/>
+<circle cx="789" cy="79" r="0.65" fill="#e2deff" opacity="0.76"/>
+<circle cx="701" cy="144" r="0.6" fill="#e2deff" opacity="0.76"/>
+<circle cx="542" cy="158" r="0.65" fill="#e2deff" opacity="0.3"/>
+<circle cx="82" cy="104" r="0.45" fill="#e2deff" opacity="0.42"/>
+<circle cx="300" cy="244" r="1.1" fill="#e2deff" opacity="0.76"/>
+<circle cx="378" cy="64" r="1.1" fill="#e2deff" opacity="0.3"/>
+<circle cx="891" cy="242" r="0.6" fill="#e2deff" opacity="0.3"/>
+<circle cx="469" cy="28" r="0.65" fill="#e2deff" opacity="0.56"/>
+<circle cx="256" cy="57" r="0.8" fill="#e2deff" opacity="0.3"/>
+<circle cx="439" cy="116" r="0.65" fill="#e2deff" opacity="0.56"/>
+<circle cx="475" cy="143" r="0.6" fill="#e2deff" opacity="0.3"/>
+<circle cx="292" cy="33" r="0.6" fill="#e2deff" opacity="0.56"/>
+<circle cx="142" cy="103" r="0.45" fill="#e2deff" opacity="0.3"/>
+<circle cx="271" cy="180" r="1.1" fill="#e2deff" opacity="0.42"/>
+<circle cx="724" cy="79" r="0.6" fill="#e2deff" opacity="0.56"/>
+<path d="M853 27l.6 2.4 2.4 .6 -2.4 .6 -.6 2.4 -.6 -2.4 -2.4 -.6 2.4 -.6Z" fill="#d9fbff" class="tw" style="animation-delay:-1.2s"/>
+<circle cx="896" cy="94" r="0.45" fill="#e2deff" opacity="0.3"/>
+<circle cx="280" cy="95" r="0.8" fill="#e2deff" opacity="0.56"/>
+<circle cx="420" cy="194" r="0.65" fill="#e2deff" opacity="0.3"/>
+<circle cx="222" cy="12" r="0.45" fill="#e2deff" opacity="0.76"/>
+<circle cx="378" cy="43" r="0.6" fill="#e2deff" opacity="0.3"/>
+<circle cx="102" cy="178" r="0.8" fill="#e2deff" opacity="0.3"/>
+<circle cx="227" cy="160" r="0.45" fill="#e2deff" opacity="0.3"/>
+<circle cx="110" cy="240" r="0.45" fill="#e2deff" opacity="0.56"/>
+<circle cx="866" cy="183" r="0.45" fill="#e2deff" opacity="0.56"/>
+<circle cx="436" cy="33" r="1.1" fill="#e2deff" opacity="0.42"/>
+<circle cx="300" cy="231" r="0.45" fill="#e2deff" opacity="0.42"/>
+<path d="M802 224l.6 2.4 2.4 .6 -2.4 .6 -.6 2.4 -.6 -2.4 -2.4 -.6 2.4 -.6Z" fill="#d9fbff" class="tw" style="animation-delay:-0.4s"/>
+<circle cx="542" cy="131" r="0.65" fill="#e2deff" opacity="0.76"/>
+<circle cx="670" cy="66" r="0.6" fill="#e2deff" opacity="0.76"/>
+<circle cx="596" cy="23" r="0.65" fill="#e2deff" opacity="0.3"/>
+<circle cx="145" cy="83" r="0.8" fill="#e2deff" opacity="0.42"/>
+<circle cx="11" cy="145" r="0.45" fill="#e2deff" opacity="0.42"/>
+<circle cx="210" cy="211" r="0.45" fill="#e2deff" opacity="0.42"/>
+<circle cx="88" cy="219" r="0.65" fill="#e2deff" opacity="0.76"/>
+<circle cx="529" cy="60" r="1.1" fill="#e2deff" opacity="0.56"/>
+<circle cx="751" cy="205" r="0.6" fill="#e2deff" opacity="0.56"/>
+<circle cx="728" cy="153" r="1.1" fill="#e2deff" opacity="0.42"/>
+<circle cx="550" cy="39" r="0.65" fill="#e2deff" opacity="0.42"/>
+<circle cx="63" cy="70" r="0.8" fill="#e2deff" opacity="0.3"/>
+<circle cx="806" cy="174" r="0.65" fill="#e2deff" opacity="0.56"/>
+<circle cx="180" cy="3" r="1.1" fill="#e2deff" opacity="0.76"/>
+<circle cx="259" cy="197" r="0.45" fill="#e2deff" opacity="0.56"/>
+<circle cx="411" cy="124" r="0.65" fill="#e2deff" opacity="0.76"/>
+<circle cx="242" cy="140" r="1.1" fill="#e2deff" opacity="0.56"/>
+<circle cx="865" cy="64" r="0.45" fill="#e2deff" opacity="0.76"/>
+<circle cx="273" cy="45" r="1.1" fill="#e2deff" opacity="0.42"/>
+<circle cx="326" cy="54" r="0.65" fill="#e2deff" opacity="0.76"/>
+<circle cx="156" cy="41" r="0.45" fill="#e2deff" opacity="0.3"/>
+<circle cx="722" cy="16" r="0.8" fill="#e2deff" opacity="0.56"/>
+<circle cx="205" cy="190" r="0.45" fill="#e2deff" opacity="0.42"/>
+<path d="M494 161l.6 2.4 2.4 .6 -2.4 .6 -.6 2.4 -.6 -2.4 -2.4 -.6 2.4 -.6Z" fill="#d9fbff" class="tw" style="animation-delay:-1.6s"/>
+<circle cx="216" cy="216" r="0.8" fill="#e2deff" opacity="0.76"/>
+<circle cx="407" cy="230" r="0.8" fill="#e2deff" opacity="0.76"/>
+<circle cx="348" cy="37" r="0.45" fill="#e2deff" opacity="0.42"/>
+<circle cx="632" cy="225" r="0.6" fill="#e2deff" opacity="0.56"/>
+<circle cx="722" cy="125" r="0.45" fill="#e2deff" opacity="0.56"/>
+<circle cx="554" cy="4" r="0.6" fill="#e2deff" opacity="0.56"/>
+<circle cx="199" cy="62" r="0.45" fill="#e2deff" opacity="0.42"/>
+<circle cx="505" cy="115" r="0.6" fill="#e2deff" opacity="0.42"/>
+<circle cx="192" cy="252" r="0.45" fill="#e2deff" opacity="0.56"/>
+<circle cx="13" cy="256" r="0.45" fill="#e2deff" opacity="0.3"/>
+<circle cx="55" cy="255" r="0.65" fill="#e2deff" opacity="0.56"/>
+<circle cx="414" cy="66" r="0.45" fill="#e2deff" opacity="0.76"/>
+<circle cx="734" cy="112" r="0.6" fill="#e2deff" opacity="0.42"/>
+<circle cx="801" cy="188" r="0.8" fill="#e2deff" opacity="0.56"/>
+<circle cx="289" cy="187" r="0.6" fill="#e2deff" opacity="0.56"/>
+<circle cx="422" cy="154" r="0.8" fill="#e2deff" opacity="0.42"/>
+<circle cx="782" cy="167" r="1.1" fill="#e2deff" opacity="0.3"/>
+<circle cx="469" cy="213" r="0.45" fill="#e2deff" opacity="0.3"/>
+<circle cx="523" cy="73" r="0.6" fill="#e2deff" opacity="0.42"/>
+<circle cx="871" cy="57" r="0.8" fill="#e2deff" opacity="0.76"/>
+<circle cx="893" cy="218" r="0.8" fill="#e2deff" opacity="0.3"/>
+<circle cx="50" cy="1" r="0.65" fill="#e2deff" opacity="0.56"/>
+<circle cx="43" cy="4" r="0.65" fill="#e2deff" opacity="0.3"/>
+<circle cx="308" cy="54" r="0.6" fill="#e2deff" opacity="0.3"/>
+<circle cx="576" cy="146" r="0.45" fill="#e2deff" opacity="0.42"/>
+<circle cx="13" cy="79" r="0.8" fill="#e2deff" opacity="0.56"/>
+<circle cx="371" cy="108" r="1.1" fill="#e2deff" opacity="0.42"/>
+<circle cx="517" cy="105" r="1.1" fill="#e2deff" opacity="0.3"/>
+<circle cx="881" cy="250" r="0.65" fill="#e2deff" opacity="0.56"/>
+<circle cx="712" cy="220" r="0.8" fill="#e2deff" opacity="0.42"/>
+<circle cx="249" cy="131" r="0.65" fill="#e2deff" opacity="0.42"/>
+<circle cx="783" cy="107" r="0.65" fill="#e2deff" opacity="0.3"/>
+<circle cx="73" cy="100" r="0.8" fill="#e2deff" opacity="0.42"/>
+<circle cx="486" cy="100" r="1.1" fill="#e2deff" opacity="0.76"/>
+<circle cx="46" cy="237" r="0.6" fill="#e2deff" opacity="0.3"/>
+<path d="M101 175l.6 2.4 2.4 .6 -2.4 .6 -.6 2.4 -.6 -2.4 -2.4 -.6 2.4 -.6Z" fill="#d9fbff" class="tw" style="animation-delay:-2s"/>
+<circle cx="835" cy="63" r="0.6" fill="#e2deff" opacity="0.3"/>
+<circle cx="853" cy="87" r="0.65" fill="#e2deff" opacity="0.56"/>
+<circle cx="603" cy="203" r="0.45" fill="#e2deff" opacity="0.56"/>
+<circle cx="512" cy="126" r="0.6" fill="#e2deff" opacity="0.56"/>
+<circle cx="409" cy="214" r="0.45" fill="#e2deff" opacity="0.56"/>
+<circle cx="197" cy="220" r="1.1" fill="#e2deff" opacity="0.56"/>
+<circle cx="500" cy="78" r="0.6" fill="#e2deff" opacity="0.56"/>
+<circle cx="490" cy="153" r="0.45" fill="#e2deff" opacity="0.76"/>
+<circle cx="360" cy="93" r="0.45" fill="#e2deff" opacity="0.3"/>
+<circle cx="285" cy="157" r="1.1" fill="#e2deff" opacity="0.76"/>
+<circle cx="754" cy="40" r="0.8" fill="#e2deff" opacity="0.3"/>
+<path d="M734 176l.6 2.4 2.4 .6 -2.4 .6 -.6 2.4 -.6 -2.4 -2.4 -.6 2.4 -.6Z" fill="#d9fbff" class="tw" style="animation-delay:-1.2s"/>
+<circle cx="55" cy="203" r="0.65" fill="#e2deff" opacity="0.3"/>
+<circle cx="91" cy="96" r="0.45" fill="#e2deff" opacity="0.42"/>
+<circle cx="675" cy="35" r="1.1" fill="#e2deff" opacity="0.56"/>
+<circle cx="173" cy="246" r="1.1" fill="#e2deff" opacity="0.42"/>
+<circle cx="358" cy="1" r="0.65" fill="#e2deff" opacity="0.76"/>
+<circle cx="489" cy="207" r="0.6" fill="#e2deff" opacity="0.56"/>
+<circle cx="761" cy="125" r="0.65" fill="#e2deff" opacity="0.76"/>
+<circle cx="228" cy="146" r="1.1" fill="#e2deff" opacity="0.3"/>
+<circle cx="210" cy="159" r="0.6" fill="#e2deff" opacity="0.76"/>
+<circle cx="630" cy="239" r="1.1" fill="#e2deff" opacity="0.76"/>
+<circle cx="800" cy="23" r="0.6" fill="#e2deff" opacity="0.56"/>
+<text x="36" y="41" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="700" letter-spacing="2.8" text-anchor="start" fill="#d1cbff">CONTRIBUTION CALENDAR</text>
+<text x="884" y="41" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="500" letter-spacing="0" text-anchor="end" fill="#c5c5fb">30 Dec 2025 – 29 Dec 2026</text>
+<text x="36" y="73" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="start" fill="#c5c5fb">Daily level</text>
+<path fill="#392d70" d="M121 68l10 -5 10 5 -10 5Z"/>
+<text x="145" y="73" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="start" fill="#c5c5fb">0</text>
+<path fill="#8942ff" d="M164 68l10 -5 10 5 -10 5Z"/>
+<text x="188" y="73" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="start" fill="#c5c5fb">1</text>
+<path fill="#bc76ff" d="M207 68l10 -5 10 5 -10 5Z"/>
+<text x="231" y="73" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="start" fill="#c5c5fb">2</text>
+<path fill="#42f5d5" d="M250 68l10 -5 10 5 -10 5Z"/>
+<text x="274" y="73" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="start" fill="#c5c5fb">3</text>
+<path fill="#23defb" d="M293 68l10 -5 10 5 -10 5Z"/>
+<text x="317" y="73" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="start" fill="#c5c5fb">4</text>
+<g data-day="2026-01-04" data-level="0"><title>2026-01-04: level 0</title><path fill="#24194e" d="M105 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M112 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M105 122l7 -4 6 4 -6 4Z"/></g>
+<text x="83" y="248" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#c5c5fb">Jan</text>
+<g data-day="2026-01-11" data-level="0"><title>2026-01-11: level 0</title><path fill="#24194e" d="M120 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M127 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M120 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-18" data-level="0"><title>2026-01-18: level 0</title><path fill="#24194e" d="M135 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M142 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M135 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-25" data-level="0"><title>2026-01-25: level 0</title><path fill="#24194e" d="M150 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M157 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M150 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-01" data-level="0"><title>2026-02-01: level 0</title><path fill="#24194e" d="M165 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M172 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M165 122l7 -4 6 4 -6 4Z"/></g>
+<text x="143" y="248" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#c5c5fb">Feb</text>
+<g data-day="2026-02-08" data-level="0"><title>2026-02-08: level 0</title><path fill="#24194e" d="M180 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M187 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M180 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-15" data-level="0"><title>2026-02-15: level 0</title><path fill="#24194e" d="M195 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M202 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M195 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-22" data-level="0"><title>2026-02-22: level 0</title><path fill="#24194e" d="M210 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M217 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M210 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-01" data-level="0"><title>2026-03-01: level 0</title><path fill="#24194e" d="M225 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M232 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M225 122l7 -4 6 4 -6 4Z"/></g>
+<text x="203" y="248" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#c5c5fb">Mar</text>
+<g data-day="2026-03-08" data-level="0"><title>2026-03-08: level 0</title><path fill="#24194e" d="M240 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M247 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M240 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-15" data-level="0"><title>2026-03-15: level 0</title><path fill="#24194e" d="M255 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M262 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M255 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-22" data-level="0"><title>2026-03-22: level 0</title><path fill="#24194e" d="M270 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M277 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M270 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-29" data-level="0"><title>2026-03-29: level 0</title><path fill="#24194e" d="M285 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M292 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M285 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-05" data-level="0"><title>2026-04-05: level 0</title><path fill="#24194e" d="M300 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M307 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M300 122l7 -4 6 4 -6 4Z"/></g>
+<text x="278" y="248" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#c5c5fb">Apr</text>
+<g data-day="2026-04-12" data-level="0"><title>2026-04-12: level 0</title><path fill="#24194e" d="M315 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M322 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M315 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-19" data-level="0"><title>2026-04-19: level 0</title><path fill="#24194e" d="M330 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M337 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M330 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-26" data-level="0"><title>2026-04-26: level 0</title><path fill="#24194e" d="M345 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M352 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M345 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-03" data-level="0"><title>2026-05-03: level 0</title><path fill="#24194e" d="M360 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M367 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M360 122l7 -4 6 4 -6 4Z"/></g>
+<text x="338" y="248" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#c5c5fb">May</text>
+<g data-day="2026-05-10" data-level="0"><title>2026-05-10: level 0</title><path fill="#24194e" d="M375 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M382 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M375 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-17" data-level="0"><title>2026-05-17: level 0</title><path fill="#24194e" d="M390 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M397 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M390 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-24" data-level="0"><title>2026-05-24: level 0</title><path fill="#24194e" d="M405 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M412 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M405 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-31" data-level="0"><title>2026-05-31: level 0</title><path fill="#24194e" d="M420 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M427 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M420 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-07" data-level="0"><title>2026-06-07: level 0</title><path fill="#24194e" d="M435 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M442 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M435 122l7 -4 6 4 -6 4Z"/></g>
+<text x="413" y="248" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#c5c5fb">Jun</text>
+<g data-day="2026-06-14" data-level="0"><title>2026-06-14: level 0</title><path fill="#24194e" d="M450 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M457 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M450 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-21" data-level="0"><title>2026-06-21: level 0</title><path fill="#24194e" d="M465 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M472 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M465 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-28" data-level="0"><title>2026-06-28: level 0</title><path fill="#24194e" d="M480 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M487 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M480 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-05" data-level="0"><title>2026-07-05: level 0</title><path fill="#24194e" d="M495 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M502 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M495 122l7 -4 6 4 -6 4Z"/></g>
+<text x="473" y="248" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#c5c5fb">Jul</text>
+<g data-day="2026-07-12" data-level="0"><title>2026-07-12: level 0</title><path fill="#24194e" d="M510 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M517 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M510 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-19" data-level="0"><title>2026-07-19: level 0</title><path fill="#24194e" d="M525 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M532 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M525 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-26" data-level="0"><title>2026-07-26: level 0</title><path fill="#24194e" d="M540 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M547 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M540 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-02" data-level="0"><title>2026-08-02: level 0</title><path fill="#24194e" d="M555 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M562 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M555 122l7 -4 6 4 -6 4Z"/></g>
+<text x="533" y="248" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#c5c5fb">Aug</text>
+<g data-day="2026-08-09" data-level="0"><title>2026-08-09: level 0</title><path fill="#24194e" d="M570 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M577 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M570 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-16" data-level="0"><title>2026-08-16: level 0</title><path fill="#24194e" d="M585 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M592 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M585 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-23" data-level="0"><title>2026-08-23: level 0</title><path fill="#24194e" d="M600 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M607 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M600 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-30" data-level="0"><title>2026-08-30: level 0</title><path fill="#24194e" d="M615 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M622 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M615 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-06" data-level="0"><title>2026-09-06: level 0</title><path fill="#24194e" d="M630 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M637 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M630 122l7 -4 6 4 -6 4Z"/></g>
+<text x="608" y="248" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#c5c5fb">Sep</text>
+<g data-day="2026-09-13" data-level="0"><title>2026-09-13: level 0</title><path fill="#24194e" d="M645 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M652 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M645 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-20" data-level="0"><title>2026-09-20: level 0</title><path fill="#24194e" d="M660 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M667 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M660 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-27" data-level="0"><title>2026-09-27: level 0</title><path fill="#24194e" d="M675 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M682 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M675 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-04" data-level="0"><title>2026-10-04: level 0</title><path fill="#24194e" d="M690 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M697 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M690 122l7 -4 6 4 -6 4Z"/></g>
+<text x="668" y="248" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#c5c5fb">Oct</text>
+<g data-day="2026-10-11" data-level="0"><title>2026-10-11: level 0</title><path fill="#24194e" d="M705 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M712 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M705 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-18" data-level="0"><title>2026-10-18: level 0</title><path fill="#24194e" d="M720 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M727 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M720 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-25" data-level="0"><title>2026-10-25: level 0</title><path fill="#24194e" d="M735 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M742 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M735 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-01" data-level="0"><title>2026-11-01: level 0</title><path fill="#24194e" d="M750 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M757 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M750 122l7 -4 6 4 -6 4Z"/></g>
+<text x="728" y="248" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#c5c5fb">Nov</text>
+<g data-day="2026-11-08" data-level="0"><title>2026-11-08: level 0</title><path fill="#24194e" d="M765 122l7 4V128l-7 -4Z"/><path fill="#180f39" d="M772 126l6 -4V124l-6 4Z"/>
+<path fill="#392d70" d="M765 122l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-15" data-level="1"><title>2026-11-15: level 1</title><path fill="#4826a1" d="M780 113l7 4V128l-7 -4Z"/><path fill="#301869" d="M787 117l6 -4V124l-6 4Z"/>
+<path fill="#8942ff" d="M780 113l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="782" y="119" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#8942ff" d="M780 113l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-22" data-level="1"><title>2026-11-22: level 1</title><path fill="#4826a1" d="M795 113l7 4V128l-7 -4Z"/><path fill="#301869" d="M802 117l6 -4V124l-6 4Z"/>
+<path fill="#8942ff" d="M795 113l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="797" y="119" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#8942ff" d="M795 113l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-29" data-level="2"><title>2026-11-29: level 2</title><path fill="#6637a3" d="M810 104l7 4V128l-7 -4Z"/><path fill="#402472" d="M817 108l6 -4V124l-6 4Z"/>
+<path fill="#bc76ff" d="M810 104l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="812" y="110" width="2" height="2.5" fill="#ffdf84"/>
+<rect x="819" y="119" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#bc76ff" d="M810 104l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-06" data-level="3"><title>2026-12-06: level 3</title><path fill="#166177" d="M825 95l7 4V128l-7 -4Z"/><path fill="#103452" d="M832 99l6 -4V124l-6 4Z"/>
+<path fill="#42f5d5" d="M825 95l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="827" y="101" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="834" y="110" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="827" y="119" width="2" height="2.5" fill="#ffdf84"/>
+<path fill="#42f5d5" d="M825 95l7 -4 6 4 -6 4Z"/></g>
+<text x="803" y="248" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#c5c5fb">Dec</text>
+<g data-day="2026-12-13" data-level="2"><title>2026-12-13: level 2</title><path fill="#6637a3" d="M840 104l7 4V128l-7 -4Z"/><path fill="#402472" d="M847 108l6 -4V124l-6 4Z"/>
+<path fill="#bc76ff" d="M840 104l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="842" y="110" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="849" y="119" width="2" height="2.5" fill="#ffdf84"/>
+<path fill="#bc76ff" d="M840 104l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-20" data-level="2"><title>2026-12-20: level 2</title><path fill="#6637a3" d="M855 104l7 4V128l-7 -4Z"/><path fill="#402472" d="M862 108l6 -4V124l-6 4Z"/>
+<path fill="#bc76ff" d="M855 104l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="857" y="110" width="2" height="2.5" fill="#ffdf84"/>
+<rect x="864" y="119" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#bc76ff" d="M855 104l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-27" data-level="2"><title>2026-12-27: level 2</title><path fill="#6637a3" d="M870 104l7 4V128l-7 -4Z"/><path fill="#402472" d="M877 108l6 -4V124l-6 4Z"/>
+<path fill="#bc76ff" d="M870 104l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="872" y="110" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="879" y="119" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#bc76ff" d="M870 104l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-05" data-level="0"><title>2026-01-05: level 0</title><path fill="#24194e" d="M98 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M105 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M98 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-12" data-level="0"><title>2026-01-12: level 0</title><path fill="#24194e" d="M113 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M120 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M113 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-19" data-level="0"><title>2026-01-19: level 0</title><path fill="#24194e" d="M128 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M135 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M128 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-26" data-level="0"><title>2026-01-26: level 0</title><path fill="#24194e" d="M143 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M150 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M143 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-02" data-level="0"><title>2026-02-02: level 0</title><path fill="#24194e" d="M158 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M165 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M158 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-09" data-level="0"><title>2026-02-09: level 0</title><path fill="#24194e" d="M173 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M180 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M173 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-16" data-level="0"><title>2026-02-16: level 0</title><path fill="#24194e" d="M188 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M195 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M188 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-23" data-level="0"><title>2026-02-23: level 0</title><path fill="#24194e" d="M203 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M210 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M203 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-02" data-level="0"><title>2026-03-02: level 0</title><path fill="#24194e" d="M218 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M225 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M218 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-09" data-level="0"><title>2026-03-09: level 0</title><path fill="#24194e" d="M233 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M240 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M233 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-16" data-level="0"><title>2026-03-16: level 0</title><path fill="#24194e" d="M248 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M255 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M248 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-23" data-level="0"><title>2026-03-23: level 0</title><path fill="#24194e" d="M263 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M270 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M263 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-30" data-level="0"><title>2026-03-30: level 0</title><path fill="#24194e" d="M278 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M285 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M278 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-06" data-level="0"><title>2026-04-06: level 0</title><path fill="#24194e" d="M293 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M300 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M293 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-13" data-level="0"><title>2026-04-13: level 0</title><path fill="#24194e" d="M308 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M315 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M308 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-20" data-level="0"><title>2026-04-20: level 0</title><path fill="#24194e" d="M323 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M330 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M323 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-27" data-level="0"><title>2026-04-27: level 0</title><path fill="#24194e" d="M338 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M345 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M338 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-04" data-level="0"><title>2026-05-04: level 0</title><path fill="#24194e" d="M353 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M360 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M353 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-11" data-level="0"><title>2026-05-11: level 0</title><path fill="#24194e" d="M368 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M375 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M368 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-18" data-level="0"><title>2026-05-18: level 0</title><path fill="#24194e" d="M383 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M390 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M383 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-25" data-level="0"><title>2026-05-25: level 0</title><path fill="#24194e" d="M398 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M405 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M398 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-01" data-level="0"><title>2026-06-01: level 0</title><path fill="#24194e" d="M413 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M420 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M413 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-08" data-level="0"><title>2026-06-08: level 0</title><path fill="#24194e" d="M428 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M435 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M428 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-15" data-level="0"><title>2026-06-15: level 0</title><path fill="#24194e" d="M443 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M450 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M443 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-22" data-level="0"><title>2026-06-22: level 0</title><path fill="#24194e" d="M458 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M465 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M458 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-29" data-level="0"><title>2026-06-29: level 0</title><path fill="#24194e" d="M473 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M480 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M473 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-06" data-level="0"><title>2026-07-06: level 0</title><path fill="#24194e" d="M488 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M495 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M488 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-13" data-level="0"><title>2026-07-13: level 0</title><path fill="#24194e" d="M503 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M510 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M503 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-20" data-level="0"><title>2026-07-20: level 0</title><path fill="#24194e" d="M518 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M525 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M518 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-27" data-level="0"><title>2026-07-27: level 0</title><path fill="#24194e" d="M533 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M540 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M533 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-03" data-level="0"><title>2026-08-03: level 0</title><path fill="#24194e" d="M548 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M555 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M548 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-10" data-level="0"><title>2026-08-10: level 0</title><path fill="#24194e" d="M563 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M570 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M563 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-17" data-level="0"><title>2026-08-17: level 0</title><path fill="#24194e" d="M578 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M585 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M578 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-24" data-level="0"><title>2026-08-24: level 0</title><path fill="#24194e" d="M593 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M600 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M593 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-31" data-level="0"><title>2026-08-31: level 0</title><path fill="#24194e" d="M608 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M615 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M608 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-07" data-level="0"><title>2026-09-07: level 0</title><path fill="#24194e" d="M623 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M630 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M623 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-14" data-level="0"><title>2026-09-14: level 0</title><path fill="#24194e" d="M638 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M645 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M638 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-21" data-level="0"><title>2026-09-21: level 0</title><path fill="#24194e" d="M653 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M660 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M653 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-28" data-level="0"><title>2026-09-28: level 0</title><path fill="#24194e" d="M668 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M675 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M668 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-05" data-level="0"><title>2026-10-05: level 0</title><path fill="#24194e" d="M683 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M690 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M683 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-12" data-level="0"><title>2026-10-12: level 0</title><path fill="#24194e" d="M698 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M705 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M698 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-19" data-level="0"><title>2026-10-19: level 0</title><path fill="#24194e" d="M713 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M720 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M713 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-26" data-level="0"><title>2026-10-26: level 0</title><path fill="#24194e" d="M728 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M735 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M728 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-02" data-level="0"><title>2026-11-02: level 0</title><path fill="#24194e" d="M743 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M750 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M743 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-09" data-level="0"><title>2026-11-09: level 0</title><path fill="#24194e" d="M758 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M765 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M758 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-16" data-level="0"><title>2026-11-16: level 0</title><path fill="#24194e" d="M773 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M780 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M773 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-23" data-level="0"><title>2026-11-23: level 0</title><path fill="#24194e" d="M788 138l7 4V144l-7 -4Z"/><path fill="#180f39" d="M795 142l6 -4V140l-6 4Z"/>
+<path fill="#392d70" d="M788 138l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-30" data-level="2"><title>2026-11-30: level 2</title><path fill="#6637a3" d="M803 120l7 4V144l-7 -4Z"/><path fill="#402472" d="M810 124l6 -4V140l-6 4Z"/>
+<path fill="#bc76ff" d="M803 120l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="805" y="126" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="812" y="135" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#bc76ff" d="M803 120l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-07" data-level="4"><title>2026-12-07: level 4</title><path fill="#12548b" d="M818 102l7 4V144l-7 -4Z"/><path fill="#112c66" d="M825 106l6 -4V140l-6 4Z"/>
+<path fill="#23defb" d="M818 102l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="820" y="108" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="827" y="117" width="2" height="2.5" fill="#ffdf84"/>
+<rect x="820" y="126" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="827" y="135" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#23defb" d="M818 102l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-14" data-level="2"><title>2026-12-14: level 2</title><path fill="#6637a3" d="M833 120l7 4V144l-7 -4Z"/><path fill="#402472" d="M840 124l6 -4V140l-6 4Z"/>
+<path fill="#bc76ff" d="M833 120l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="835" y="126" width="2" height="2.5" fill="#ffdf84"/>
+<rect x="842" y="135" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#bc76ff" d="M833 120l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-21" data-level="3"><title>2026-12-21: level 3</title><path fill="#166177" d="M848 111l7 4V144l-7 -4Z"/><path fill="#103452" d="M855 115l6 -4V140l-6 4Z"/>
+<path fill="#42f5d5" d="M848 111l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="850" y="117" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="857" y="126" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="850" y="135" width="2" height="2.5" fill="#ffdf84"/>
+<path fill="#42f5d5" d="M848 111l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-28" data-level="2"><title>2026-12-28: level 2</title><path fill="#6637a3" d="M863 120l7 4V144l-7 -4Z"/><path fill="#402472" d="M870 124l6 -4V140l-6 4Z"/>
+<path fill="#bc76ff" d="M863 120l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="865" y="126" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="872" y="135" width="2" height="2.5" fill="#ffdf84"/>
+<path fill="#bc76ff" d="M863 120l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2025-12-30" data-level="0"><title>2025-12-30: level 0</title><path fill="#24194e" d="M76 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M83 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M76 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-06" data-level="0"><title>2026-01-06: level 0</title><path fill="#24194e" d="M91 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M98 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M91 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-13" data-level="0"><title>2026-01-13: level 0</title><path fill="#24194e" d="M106 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M113 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M106 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-20" data-level="0"><title>2026-01-20: level 0</title><path fill="#24194e" d="M121 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M128 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M121 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-27" data-level="0"><title>2026-01-27: level 0</title><path fill="#24194e" d="M136 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M143 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M136 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-03" data-level="0"><title>2026-02-03: level 0</title><path fill="#24194e" d="M151 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M158 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M151 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-10" data-level="0"><title>2026-02-10: level 0</title><path fill="#24194e" d="M166 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M173 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M166 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-17" data-level="0"><title>2026-02-17: level 0</title><path fill="#24194e" d="M181 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M188 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M181 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-24" data-level="0"><title>2026-02-24: level 0</title><path fill="#24194e" d="M196 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M203 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M196 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-03" data-level="0"><title>2026-03-03: level 0</title><path fill="#24194e" d="M211 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M218 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M211 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-10" data-level="0"><title>2026-03-10: level 0</title><path fill="#24194e" d="M226 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M233 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M226 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-17" data-level="0"><title>2026-03-17: level 0</title><path fill="#24194e" d="M241 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M248 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M241 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-24" data-level="0"><title>2026-03-24: level 0</title><path fill="#24194e" d="M256 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M263 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M256 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-31" data-level="0"><title>2026-03-31: level 0</title><path fill="#24194e" d="M271 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M278 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M271 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-07" data-level="0"><title>2026-04-07: level 0</title><path fill="#24194e" d="M286 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M293 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M286 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-14" data-level="0"><title>2026-04-14: level 0</title><path fill="#24194e" d="M301 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M308 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M301 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-21" data-level="0"><title>2026-04-21: level 0</title><path fill="#24194e" d="M316 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M323 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M316 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-28" data-level="0"><title>2026-04-28: level 0</title><path fill="#24194e" d="M331 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M338 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M331 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-05" data-level="0"><title>2026-05-05: level 0</title><path fill="#24194e" d="M346 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M353 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M346 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-12" data-level="0"><title>2026-05-12: level 0</title><path fill="#24194e" d="M361 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M368 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M361 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-19" data-level="0"><title>2026-05-19: level 0</title><path fill="#24194e" d="M376 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M383 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M376 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-26" data-level="0"><title>2026-05-26: level 0</title><path fill="#24194e" d="M391 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M398 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M391 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-02" data-level="0"><title>2026-06-02: level 0</title><path fill="#24194e" d="M406 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M413 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M406 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-09" data-level="0"><title>2026-06-09: level 0</title><path fill="#24194e" d="M421 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M428 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M421 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-16" data-level="0"><title>2026-06-16: level 0</title><path fill="#24194e" d="M436 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M443 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M436 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-23" data-level="0"><title>2026-06-23: level 0</title><path fill="#24194e" d="M451 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M458 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M451 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-30" data-level="0"><title>2026-06-30: level 0</title><path fill="#24194e" d="M466 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M473 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M466 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-07" data-level="0"><title>2026-07-07: level 0</title><path fill="#24194e" d="M481 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M488 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M481 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-14" data-level="0"><title>2026-07-14: level 0</title><path fill="#24194e" d="M496 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M503 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M496 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-21" data-level="0"><title>2026-07-21: level 0</title><path fill="#24194e" d="M511 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M518 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M511 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-28" data-level="0"><title>2026-07-28: level 0</title><path fill="#24194e" d="M526 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M533 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M526 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-04" data-level="0"><title>2026-08-04: level 0</title><path fill="#24194e" d="M541 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M548 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M541 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-11" data-level="0"><title>2026-08-11: level 0</title><path fill="#24194e" d="M556 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M563 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M556 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-18" data-level="0"><title>2026-08-18: level 0</title><path fill="#24194e" d="M571 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M578 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M571 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-25" data-level="0"><title>2026-08-25: level 0</title><path fill="#24194e" d="M586 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M593 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M586 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-01" data-level="0"><title>2026-09-01: level 0</title><path fill="#24194e" d="M601 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M608 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M601 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-08" data-level="0"><title>2026-09-08: level 0</title><path fill="#24194e" d="M616 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M623 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M616 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-15" data-level="0"><title>2026-09-15: level 0</title><path fill="#24194e" d="M631 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M638 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M631 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-22" data-level="0"><title>2026-09-22: level 0</title><path fill="#24194e" d="M646 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M653 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M646 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-29" data-level="0"><title>2026-09-29: level 0</title><path fill="#24194e" d="M661 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M668 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M661 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-06" data-level="0"><title>2026-10-06: level 0</title><path fill="#24194e" d="M676 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M683 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M676 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-13" data-level="0"><title>2026-10-13: level 0</title><path fill="#24194e" d="M691 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M698 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M691 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-20" data-level="0"><title>2026-10-20: level 0</title><path fill="#24194e" d="M706 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M713 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M706 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-27" data-level="0"><title>2026-10-27: level 0</title><path fill="#24194e" d="M721 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M728 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M721 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-03" data-level="0"><title>2026-11-03: level 0</title><path fill="#24194e" d="M736 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M743 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M736 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-10" data-level="0"><title>2026-11-10: level 0</title><path fill="#24194e" d="M751 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M758 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M751 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-17" data-level="0"><title>2026-11-17: level 0</title><path fill="#24194e" d="M766 154l7 4V160l-7 -4Z"/><path fill="#180f39" d="M773 158l6 -4V156l-6 4Z"/>
+<path fill="#392d70" d="M766 154l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-24" data-level="4"><title>2026-11-24: level 4</title><path fill="#12548b" d="M781 118l7 4V160l-7 -4Z"/><path fill="#112c66" d="M788 122l6 -4V156l-6 4Z"/>
+<path fill="#23defb" d="M781 118l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="783" y="124" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="790" y="133" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="783" y="142" width="2" height="2.5" fill="#ffdf84"/>
+<rect x="790" y="151" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#23defb" d="M781 118l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-01" data-level="2"><title>2026-12-01: level 2</title><path fill="#6637a3" d="M796 136l7 4V160l-7 -4Z"/><path fill="#402472" d="M803 140l6 -4V156l-6 4Z"/>
+<path fill="#bc76ff" d="M796 136l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="798" y="142" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="805" y="151" width="2" height="2.5" fill="#ffdf84"/>
+<path fill="#bc76ff" d="M796 136l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-08" data-level="3"><title>2026-12-08: level 3</title><path fill="#166177" d="M811 127l7 4V160l-7 -4Z"/><path fill="#103452" d="M818 131l6 -4V156l-6 4Z"/>
+<path fill="#42f5d5" d="M811 127l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="813" y="133" width="2" height="2.5" fill="#ffdf84"/>
+<rect x="820" y="142" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="813" y="151" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#42f5d5" d="M811 127l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-15" data-level="1"><title>2026-12-15: level 1</title><path fill="#4826a1" d="M826 145l7 4V160l-7 -4Z"/><path fill="#301869" d="M833 149l6 -4V156l-6 4Z"/>
+<path fill="#8942ff" d="M826 145l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="828" y="151" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#8942ff" d="M826 145l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-22" data-level="2"><title>2026-12-22: level 2</title><path fill="#6637a3" d="M841 136l7 4V160l-7 -4Z"/><path fill="#402472" d="M848 140l6 -4V156l-6 4Z"/>
+<path fill="#bc76ff" d="M841 136l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="843" y="142" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="850" y="151" width="2" height="2.5" fill="#ffdf84"/>
+<path fill="#bc76ff" d="M841 136l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-29" data-level="1"><title>2026-12-29: level 1</title><path fill="#4826a1" d="M856 145l7 4V160l-7 -4Z"/><path fill="#301869" d="M863 149l6 -4V156l-6 4Z"/>
+<path fill="#8942ff" d="M856 145l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="858" y="151" width="2" height="2.5" fill="#ffdf84"/>
+<path fill="#8942ff" d="M856 145l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2025-12-31" data-level="0"><title>2025-12-31: level 0</title><path fill="#24194e" d="M69 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M76 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M69 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-07" data-level="0"><title>2026-01-07: level 0</title><path fill="#24194e" d="M84 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M91 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M84 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-14" data-level="0"><title>2026-01-14: level 0</title><path fill="#24194e" d="M99 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M106 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M99 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-21" data-level="0"><title>2026-01-21: level 0</title><path fill="#24194e" d="M114 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M121 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M114 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-28" data-level="0"><title>2026-01-28: level 0</title><path fill="#24194e" d="M129 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M136 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M129 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-04" data-level="0"><title>2026-02-04: level 0</title><path fill="#24194e" d="M144 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M151 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M144 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-11" data-level="0"><title>2026-02-11: level 0</title><path fill="#24194e" d="M159 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M166 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M159 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-18" data-level="0"><title>2026-02-18: level 0</title><path fill="#24194e" d="M174 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M181 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M174 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-25" data-level="0"><title>2026-02-25: level 0</title><path fill="#24194e" d="M189 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M196 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M189 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-04" data-level="0"><title>2026-03-04: level 0</title><path fill="#24194e" d="M204 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M211 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M204 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-11" data-level="0"><title>2026-03-11: level 0</title><path fill="#24194e" d="M219 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M226 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M219 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-18" data-level="0"><title>2026-03-18: level 0</title><path fill="#24194e" d="M234 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M241 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M234 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-25" data-level="0"><title>2026-03-25: level 0</title><path fill="#24194e" d="M249 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M256 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M249 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-01" data-level="0"><title>2026-04-01: level 0</title><path fill="#24194e" d="M264 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M271 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M264 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-08" data-level="0"><title>2026-04-08: level 0</title><path fill="#24194e" d="M279 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M286 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M279 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-15" data-level="0"><title>2026-04-15: level 0</title><path fill="#24194e" d="M294 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M301 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M294 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-22" data-level="0"><title>2026-04-22: level 0</title><path fill="#24194e" d="M309 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M316 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M309 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-29" data-level="0"><title>2026-04-29: level 0</title><path fill="#24194e" d="M324 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M331 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M324 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-06" data-level="0"><title>2026-05-06: level 0</title><path fill="#24194e" d="M339 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M346 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M339 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-13" data-level="0"><title>2026-05-13: level 0</title><path fill="#24194e" d="M354 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M361 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M354 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-20" data-level="0"><title>2026-05-20: level 0</title><path fill="#24194e" d="M369 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M376 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M369 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-27" data-level="0"><title>2026-05-27: level 0</title><path fill="#24194e" d="M384 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M391 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M384 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-03" data-level="0"><title>2026-06-03: level 0</title><path fill="#24194e" d="M399 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M406 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M399 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-10" data-level="0"><title>2026-06-10: level 0</title><path fill="#24194e" d="M414 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M421 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M414 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-17" data-level="0"><title>2026-06-17: level 0</title><path fill="#24194e" d="M429 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M436 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M429 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-24" data-level="0"><title>2026-06-24: level 0</title><path fill="#24194e" d="M444 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M451 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M444 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-01" data-level="0"><title>2026-07-01: level 0</title><path fill="#24194e" d="M459 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M466 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M459 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-08" data-level="0"><title>2026-07-08: level 0</title><path fill="#24194e" d="M474 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M481 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M474 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-15" data-level="0"><title>2026-07-15: level 0</title><path fill="#24194e" d="M489 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M496 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M489 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-22" data-level="0"><title>2026-07-22: level 0</title><path fill="#24194e" d="M504 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M511 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M504 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-29" data-level="0"><title>2026-07-29: level 0</title><path fill="#24194e" d="M519 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M526 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M519 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-05" data-level="0"><title>2026-08-05: level 0</title><path fill="#24194e" d="M534 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M541 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M534 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-12" data-level="0"><title>2026-08-12: level 0</title><path fill="#24194e" d="M549 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M556 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M549 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-19" data-level="0"><title>2026-08-19: level 0</title><path fill="#24194e" d="M564 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M571 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M564 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-26" data-level="0"><title>2026-08-26: level 0</title><path fill="#24194e" d="M579 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M586 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M579 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-02" data-level="1"><title>2026-09-02: level 1</title><path fill="#4826a1" d="M594 161l7 4V176l-7 -4Z"/><path fill="#301869" d="M601 165l6 -4V172l-6 4Z"/>
+<path fill="#8942ff" d="M594 161l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="596" y="167" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#8942ff" d="M594 161l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-09" data-level="0"><title>2026-09-09: level 0</title><path fill="#24194e" d="M609 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M616 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M609 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-16" data-level="0"><title>2026-09-16: level 0</title><path fill="#24194e" d="M624 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M631 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M624 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-23" data-level="0"><title>2026-09-23: level 0</title><path fill="#24194e" d="M639 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M646 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M639 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-30" data-level="0"><title>2026-09-30: level 0</title><path fill="#24194e" d="M654 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M661 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M654 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-07" data-level="0"><title>2026-10-07: level 0</title><path fill="#24194e" d="M669 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M676 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M669 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-14" data-level="0"><title>2026-10-14: level 0</title><path fill="#24194e" d="M684 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M691 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M684 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-21" data-level="0"><title>2026-10-21: level 0</title><path fill="#24194e" d="M699 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M706 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M699 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-28" data-level="0"><title>2026-10-28: level 0</title><path fill="#24194e" d="M714 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M721 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M714 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-04" data-level="0"><title>2026-11-04: level 0</title><path fill="#24194e" d="M729 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M736 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M729 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-11" data-level="0"><title>2026-11-11: level 0</title><path fill="#24194e" d="M744 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M751 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M744 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-18" data-level="0"><title>2026-11-18: level 0</title><path fill="#24194e" d="M759 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M766 174l6 -4V172l-6 4Z"/>
+<path fill="#392d70" d="M759 170l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-25" data-level="1"><title>2026-11-25: level 1</title><path fill="#4826a1" d="M774 161l7 4V176l-7 -4Z"/><path fill="#301869" d="M781 165l6 -4V172l-6 4Z"/>
+<path fill="#8942ff" d="M774 161l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="776" y="167" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#8942ff" d="M774 161l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-02" data-level="3"><title>2026-12-02: level 3</title><path fill="#166177" d="M789 143l7 4V176l-7 -4Z"/><path fill="#103452" d="M796 147l6 -4V172l-6 4Z"/>
+<path fill="#42f5d5" d="M789 143l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="791" y="149" width="2" height="2.5" fill="#ffdf84"/>
+<rect x="798" y="158" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="791" y="167" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#42f5d5" d="M789 143l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-09" data-level="2"><title>2026-12-09: level 2</title><path fill="#6637a3" d="M804 152l7 4V176l-7 -4Z"/><path fill="#402472" d="M811 156l6 -4V172l-6 4Z"/>
+<path fill="#bc76ff" d="M804 152l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="806" y="158" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="813" y="167" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#bc76ff" d="M804 152l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-16" data-level="2"><title>2026-12-16: level 2</title><path fill="#6637a3" d="M819 152l7 4V176l-7 -4Z"/><path fill="#402472" d="M826 156l6 -4V172l-6 4Z"/>
+<path fill="#bc76ff" d="M819 152l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="821" y="158" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="828" y="167" width="2" height="2.5" fill="#ffdf84"/>
+<path fill="#bc76ff" d="M819 152l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-23" data-level="3"><title>2026-12-23: level 3</title><path fill="#166177" d="M834 143l7 4V176l-7 -4Z"/><path fill="#103452" d="M841 147l6 -4V172l-6 4Z"/>
+<path fill="#42f5d5" d="M834 143l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="836" y="149" width="2" height="2.5" fill="#ffdf84"/>
+<rect x="843" y="158" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="836" y="167" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#42f5d5" d="M834 143l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-01" data-level="0"><title>2026-01-01: level 0</title><path fill="#24194e" d="M62 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M69 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M62 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-08" data-level="0"><title>2026-01-08: level 0</title><path fill="#24194e" d="M77 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M84 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M77 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-15" data-level="0"><title>2026-01-15: level 0</title><path fill="#24194e" d="M92 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M99 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M92 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-22" data-level="0"><title>2026-01-22: level 0</title><path fill="#24194e" d="M107 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M114 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M107 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-29" data-level="0"><title>2026-01-29: level 0</title><path fill="#24194e" d="M122 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M129 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M122 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-05" data-level="0"><title>2026-02-05: level 0</title><path fill="#24194e" d="M137 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M144 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M137 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-12" data-level="0"><title>2026-02-12: level 0</title><path fill="#24194e" d="M152 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M159 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M152 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-19" data-level="0"><title>2026-02-19: level 0</title><path fill="#24194e" d="M167 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M174 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M167 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-26" data-level="0"><title>2026-02-26: level 0</title><path fill="#24194e" d="M182 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M189 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M182 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-05" data-level="0"><title>2026-03-05: level 0</title><path fill="#24194e" d="M197 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M204 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M197 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-12" data-level="0"><title>2026-03-12: level 0</title><path fill="#24194e" d="M212 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M219 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M212 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-19" data-level="0"><title>2026-03-19: level 0</title><path fill="#24194e" d="M227 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M234 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M227 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-26" data-level="0"><title>2026-03-26: level 0</title><path fill="#24194e" d="M242 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M249 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M242 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-02" data-level="0"><title>2026-04-02: level 0</title><path fill="#24194e" d="M257 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M264 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M257 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-09" data-level="0"><title>2026-04-09: level 0</title><path fill="#24194e" d="M272 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M279 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M272 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-16" data-level="0"><title>2026-04-16: level 0</title><path fill="#24194e" d="M287 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M294 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M287 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-23" data-level="0"><title>2026-04-23: level 0</title><path fill="#24194e" d="M302 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M309 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M302 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-30" data-level="0"><title>2026-04-30: level 0</title><path fill="#24194e" d="M317 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M324 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M317 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-07" data-level="0"><title>2026-05-07: level 0</title><path fill="#24194e" d="M332 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M339 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M332 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-14" data-level="0"><title>2026-05-14: level 0</title><path fill="#24194e" d="M347 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M354 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M347 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-21" data-level="0"><title>2026-05-21: level 0</title><path fill="#24194e" d="M362 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M369 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M362 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-28" data-level="0"><title>2026-05-28: level 0</title><path fill="#24194e" d="M377 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M384 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M377 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-04" data-level="0"><title>2026-06-04: level 0</title><path fill="#24194e" d="M392 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M399 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M392 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-11" data-level="0"><title>2026-06-11: level 0</title><path fill="#24194e" d="M407 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M414 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M407 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-18" data-level="0"><title>2026-06-18: level 0</title><path fill="#24194e" d="M422 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M429 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M422 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-25" data-level="0"><title>2026-06-25: level 0</title><path fill="#24194e" d="M437 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M444 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M437 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-02" data-level="0"><title>2026-07-02: level 0</title><path fill="#24194e" d="M452 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M459 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M452 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-09" data-level="0"><title>2026-07-09: level 0</title><path fill="#24194e" d="M467 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M474 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M467 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-16" data-level="0"><title>2026-07-16: level 0</title><path fill="#24194e" d="M482 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M489 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M482 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-23" data-level="0"><title>2026-07-23: level 0</title><path fill="#24194e" d="M497 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M504 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M497 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-30" data-level="0"><title>2026-07-30: level 0</title><path fill="#24194e" d="M512 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M519 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M512 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-06" data-level="0"><title>2026-08-06: level 0</title><path fill="#24194e" d="M527 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M534 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M527 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-13" data-level="0"><title>2026-08-13: level 0</title><path fill="#24194e" d="M542 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M549 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M542 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-20" data-level="0"><title>2026-08-20: level 0</title><path fill="#24194e" d="M557 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M564 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M557 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-27" data-level="0"><title>2026-08-27: level 0</title><path fill="#24194e" d="M572 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M579 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M572 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-03" data-level="0"><title>2026-09-03: level 0</title><path fill="#24194e" d="M587 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M594 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M587 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-10" data-level="0"><title>2026-09-10: level 0</title><path fill="#24194e" d="M602 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M609 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M602 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-17" data-level="0"><title>2026-09-17: level 0</title><path fill="#24194e" d="M617 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M624 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M617 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-24" data-level="0"><title>2026-09-24: level 0</title><path fill="#24194e" d="M632 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M639 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M632 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-01" data-level="0"><title>2026-10-01: level 0</title><path fill="#24194e" d="M647 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M654 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M647 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-08" data-level="0"><title>2026-10-08: level 0</title><path fill="#24194e" d="M662 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M669 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M662 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-15" data-level="0"><title>2026-10-15: level 0</title><path fill="#24194e" d="M677 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M684 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M677 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-22" data-level="0"><title>2026-10-22: level 0</title><path fill="#24194e" d="M692 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M699 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M692 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-29" data-level="0"><title>2026-10-29: level 0</title><path fill="#24194e" d="M707 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M714 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M707 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-05" data-level="0"><title>2026-11-05: level 0</title><path fill="#24194e" d="M722 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M729 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M722 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-12" data-level="0"><title>2026-11-12: level 0</title><path fill="#24194e" d="M737 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M744 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M737 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-19" data-level="0"><title>2026-11-19: level 0</title><path fill="#24194e" d="M752 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M759 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M752 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-26" data-level="2"><title>2026-11-26: level 2</title><path fill="#6637a3" d="M767 168l7 4V192l-7 -4Z"/><path fill="#402472" d="M774 172l6 -4V188l-6 4Z"/>
+<path fill="#bc76ff" d="M767 168l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="769" y="174" width="2" height="2.5" fill="#ffdf84"/>
+<rect x="776" y="183" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#bc76ff" d="M767 168l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-03" data-level="4"><title>2026-12-03: level 4</title><path fill="#12548b" d="M782 150l7 4V192l-7 -4Z"/><path fill="#112c66" d="M789 154l6 -4V188l-6 4Z"/>
+<path fill="#23defb" d="M782 150l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="784" y="156" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="791" y="165" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="784" y="174" width="2" height="2.5" fill="#ffdf84"/>
+<rect x="791" y="183" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#23defb" d="M782 150l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-10" data-level="0"><title>2026-12-10: level 0</title><path fill="#24194e" d="M797 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M804 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M797 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-17" data-level="2"><title>2026-12-17: level 2</title><path fill="#6637a3" d="M812 168l7 4V192l-7 -4Z"/><path fill="#402472" d="M819 172l6 -4V188l-6 4Z"/>
+<path fill="#bc76ff" d="M812 168l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="814" y="174" width="2" height="2.5" fill="#ffdf84"/>
+<rect x="821" y="183" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#bc76ff" d="M812 168l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-24" data-level="2"><title>2026-12-24: level 2</title><path fill="#6637a3" d="M827 168l7 4V192l-7 -4Z"/><path fill="#402472" d="M834 172l6 -4V188l-6 4Z"/>
+<path fill="#bc76ff" d="M827 168l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="829" y="174" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="836" y="183" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#bc76ff" d="M827 168l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-02" data-level="0"><title>2026-01-02: level 0</title><path fill="#24194e" d="M55 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M62 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M55 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-09" data-level="0"><title>2026-01-09: level 0</title><path fill="#24194e" d="M70 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M77 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M70 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-16" data-level="0"><title>2026-01-16: level 0</title><path fill="#24194e" d="M85 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M92 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M85 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-23" data-level="0"><title>2026-01-23: level 0</title><path fill="#24194e" d="M100 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M107 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M100 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-30" data-level="0"><title>2026-01-30: level 0</title><path fill="#24194e" d="M115 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M122 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M115 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-06" data-level="0"><title>2026-02-06: level 0</title><path fill="#24194e" d="M130 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M137 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M130 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-13" data-level="0"><title>2026-02-13: level 0</title><path fill="#24194e" d="M145 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M152 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M145 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-20" data-level="0"><title>2026-02-20: level 0</title><path fill="#24194e" d="M160 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M167 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M160 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-27" data-level="1"><title>2026-02-27: level 1</title><path fill="#4826a1" d="M175 193l7 4V208l-7 -4Z"/><path fill="#301869" d="M182 197l6 -4V204l-6 4Z"/>
+<path fill="#8942ff" d="M175 193l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="177" y="199" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#8942ff" d="M175 193l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-06" data-level="0"><title>2026-03-06: level 0</title><path fill="#24194e" d="M190 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M197 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M190 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-13" data-level="0"><title>2026-03-13: level 0</title><path fill="#24194e" d="M205 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M212 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M205 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-20" data-level="0"><title>2026-03-20: level 0</title><path fill="#24194e" d="M220 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M227 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M220 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-27" data-level="0"><title>2026-03-27: level 0</title><path fill="#24194e" d="M235 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M242 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M235 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-03" data-level="0"><title>2026-04-03: level 0</title><path fill="#24194e" d="M250 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M257 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M250 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-10" data-level="0"><title>2026-04-10: level 0</title><path fill="#24194e" d="M265 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M272 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M265 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-17" data-level="0"><title>2026-04-17: level 0</title><path fill="#24194e" d="M280 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M287 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M280 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-24" data-level="0"><title>2026-04-24: level 0</title><path fill="#24194e" d="M295 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M302 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M295 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-01" data-level="0"><title>2026-05-01: level 0</title><path fill="#24194e" d="M310 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M317 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M310 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-08" data-level="0"><title>2026-05-08: level 0</title><path fill="#24194e" d="M325 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M332 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M325 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-15" data-level="0"><title>2026-05-15: level 0</title><path fill="#24194e" d="M340 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M347 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M340 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-22" data-level="0"><title>2026-05-22: level 0</title><path fill="#24194e" d="M355 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M362 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M355 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-29" data-level="0"><title>2026-05-29: level 0</title><path fill="#24194e" d="M370 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M377 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M370 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-05" data-level="0"><title>2026-06-05: level 0</title><path fill="#24194e" d="M385 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M392 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M385 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-12" data-level="0"><title>2026-06-12: level 0</title><path fill="#24194e" d="M400 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M407 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M400 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-19" data-level="0"><title>2026-06-19: level 0</title><path fill="#24194e" d="M415 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M422 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M415 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-26" data-level="0"><title>2026-06-26: level 0</title><path fill="#24194e" d="M430 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M437 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M430 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-03" data-level="0"><title>2026-07-03: level 0</title><path fill="#24194e" d="M445 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M452 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M445 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-10" data-level="0"><title>2026-07-10: level 0</title><path fill="#24194e" d="M460 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M467 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M460 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-17" data-level="0"><title>2026-07-17: level 0</title><path fill="#24194e" d="M475 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M482 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M475 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-24" data-level="0"><title>2026-07-24: level 0</title><path fill="#24194e" d="M490 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M497 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M490 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-31" data-level="0"><title>2026-07-31: level 0</title><path fill="#24194e" d="M505 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M512 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M505 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-07" data-level="0"><title>2026-08-07: level 0</title><path fill="#24194e" d="M520 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M527 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M520 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-14" data-level="0"><title>2026-08-14: level 0</title><path fill="#24194e" d="M535 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M542 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M535 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-21" data-level="0"><title>2026-08-21: level 0</title><path fill="#24194e" d="M550 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M557 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M550 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-28" data-level="0"><title>2026-08-28: level 0</title><path fill="#24194e" d="M565 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M572 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M565 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-04" data-level="0"><title>2026-09-04: level 0</title><path fill="#24194e" d="M580 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M587 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M580 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-11" data-level="0"><title>2026-09-11: level 0</title><path fill="#24194e" d="M595 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M602 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M595 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-18" data-level="0"><title>2026-09-18: level 0</title><path fill="#24194e" d="M610 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M617 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M610 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-25" data-level="0"><title>2026-09-25: level 0</title><path fill="#24194e" d="M625 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M632 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M625 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-02" data-level="0"><title>2026-10-02: level 0</title><path fill="#24194e" d="M640 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M647 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M640 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-09" data-level="1"><title>2026-10-09: level 1</title><path fill="#4826a1" d="M655 193l7 4V208l-7 -4Z"/><path fill="#301869" d="M662 197l6 -4V204l-6 4Z"/>
+<path fill="#8942ff" d="M655 193l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="657" y="199" width="2" height="2.5" fill="#ffdf84"/>
+<path fill="#8942ff" d="M655 193l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-16" data-level="0"><title>2026-10-16: level 0</title><path fill="#24194e" d="M670 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M677 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M670 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-23" data-level="0"><title>2026-10-23: level 0</title><path fill="#24194e" d="M685 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M692 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M685 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-30" data-level="0"><title>2026-10-30: level 0</title><path fill="#24194e" d="M700 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M707 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M700 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-06" data-level="0"><title>2026-11-06: level 0</title><path fill="#24194e" d="M715 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M722 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M715 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-13" data-level="0"><title>2026-11-13: level 0</title><path fill="#24194e" d="M730 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M737 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M730 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-20" data-level="0"><title>2026-11-20: level 0</title><path fill="#24194e" d="M745 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M752 206l6 -4V204l-6 4Z"/>
+<path fill="#392d70" d="M745 202l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-27" data-level="3"><title>2026-11-27: level 3</title><path fill="#166177" d="M760 175l7 4V208l-7 -4Z"/><path fill="#103452" d="M767 179l6 -4V204l-6 4Z"/>
+<path fill="#42f5d5" d="M760 175l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="762" y="181" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="769" y="190" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="762" y="199" width="2" height="2.5" fill="#ffdf84"/>
+<path fill="#42f5d5" d="M760 175l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-04" data-level="2"><title>2026-12-04: level 2</title><path fill="#6637a3" d="M775 184l7 4V208l-7 -4Z"/><path fill="#402472" d="M782 188l6 -4V204l-6 4Z"/>
+<path fill="#bc76ff" d="M775 184l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="777" y="190" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="784" y="199" width="2" height="2.5" fill="#ffdf84"/>
+<path fill="#bc76ff" d="M775 184l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-11" data-level="2"><title>2026-12-11: level 2</title><path fill="#6637a3" d="M790 184l7 4V208l-7 -4Z"/><path fill="#402472" d="M797 188l6 -4V204l-6 4Z"/>
+<path fill="#bc76ff" d="M790 184l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="792" y="190" width="2" height="2.5" fill="#ffdf84"/>
+<rect x="799" y="199" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#bc76ff" d="M790 184l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-18" data-level="2"><title>2026-12-18: level 2</title><path fill="#6637a3" d="M805 184l7 4V208l-7 -4Z"/><path fill="#402472" d="M812 188l6 -4V204l-6 4Z"/>
+<path fill="#bc76ff" d="M805 184l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="807" y="190" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="814" y="199" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#bc76ff" d="M805 184l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-25" data-level="2"><title>2026-12-25: level 2</title><path fill="#6637a3" d="M820 184l7 4V208l-7 -4Z"/><path fill="#402472" d="M827 188l6 -4V204l-6 4Z"/>
+<path fill="#bc76ff" d="M820 184l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="822" y="190" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="829" y="199" width="2" height="2.5" fill="#ffdf84"/>
+<path fill="#bc76ff" d="M820 184l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-03" data-level="0"><title>2026-01-03: level 0</title><path fill="#24194e" d="M48 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M55 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M48 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-10" data-level="0"><title>2026-01-10: level 0</title><path fill="#24194e" d="M63 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M70 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M63 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-17" data-level="0"><title>2026-01-17: level 0</title><path fill="#24194e" d="M78 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M85 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M78 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-24" data-level="0"><title>2026-01-24: level 0</title><path fill="#24194e" d="M93 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M100 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M93 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-01-31" data-level="0"><title>2026-01-31: level 0</title><path fill="#24194e" d="M108 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M115 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M108 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-07" data-level="0"><title>2026-02-07: level 0</title><path fill="#24194e" d="M123 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M130 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M123 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-14" data-level="0"><title>2026-02-14: level 0</title><path fill="#24194e" d="M138 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M145 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M138 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-21" data-level="0"><title>2026-02-21: level 0</title><path fill="#24194e" d="M153 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M160 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M153 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-02-28" data-level="0"><title>2026-02-28: level 0</title><path fill="#24194e" d="M168 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M175 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M168 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-07" data-level="0"><title>2026-03-07: level 0</title><path fill="#24194e" d="M183 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M190 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M183 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-14" data-level="0"><title>2026-03-14: level 0</title><path fill="#24194e" d="M198 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M205 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M198 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-21" data-level="0"><title>2026-03-21: level 0</title><path fill="#24194e" d="M213 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M220 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M213 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-03-28" data-level="0"><title>2026-03-28: level 0</title><path fill="#24194e" d="M228 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M235 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M228 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-04" data-level="0"><title>2026-04-04: level 0</title><path fill="#24194e" d="M243 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M250 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M243 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-11" data-level="0"><title>2026-04-11: level 0</title><path fill="#24194e" d="M258 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M265 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M258 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-18" data-level="0"><title>2026-04-18: level 0</title><path fill="#24194e" d="M273 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M280 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M273 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-04-25" data-level="0"><title>2026-04-25: level 0</title><path fill="#24194e" d="M288 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M295 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M288 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-02" data-level="0"><title>2026-05-02: level 0</title><path fill="#24194e" d="M303 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M310 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M303 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-09" data-level="0"><title>2026-05-09: level 0</title><path fill="#24194e" d="M318 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M325 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M318 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-16" data-level="0"><title>2026-05-16: level 0</title><path fill="#24194e" d="M333 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M340 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M333 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-23" data-level="0"><title>2026-05-23: level 0</title><path fill="#24194e" d="M348 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M355 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M348 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-05-30" data-level="0"><title>2026-05-30: level 0</title><path fill="#24194e" d="M363 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M370 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M363 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-06" data-level="0"><title>2026-06-06: level 0</title><path fill="#24194e" d="M378 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M385 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M378 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-13" data-level="0"><title>2026-06-13: level 0</title><path fill="#24194e" d="M393 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M400 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M393 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-20" data-level="0"><title>2026-06-20: level 0</title><path fill="#24194e" d="M408 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M415 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M408 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-06-27" data-level="0"><title>2026-06-27: level 0</title><path fill="#24194e" d="M423 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M430 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M423 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-04" data-level="0"><title>2026-07-04: level 0</title><path fill="#24194e" d="M438 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M445 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M438 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-11" data-level="0"><title>2026-07-11: level 0</title><path fill="#24194e" d="M453 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M460 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M453 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-18" data-level="0"><title>2026-07-18: level 0</title><path fill="#24194e" d="M468 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M475 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M468 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-07-25" data-level="0"><title>2026-07-25: level 0</title><path fill="#24194e" d="M483 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M490 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M483 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-01" data-level="0"><title>2026-08-01: level 0</title><path fill="#24194e" d="M498 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M505 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M498 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-08" data-level="0"><title>2026-08-08: level 0</title><path fill="#24194e" d="M513 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M520 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M513 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-15" data-level="0"><title>2026-08-15: level 0</title><path fill="#24194e" d="M528 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M535 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M528 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-22" data-level="0"><title>2026-08-22: level 0</title><path fill="#24194e" d="M543 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M550 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M543 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-08-29" data-level="0"><title>2026-08-29: level 0</title><path fill="#24194e" d="M558 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M565 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M558 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-05" data-level="0"><title>2026-09-05: level 0</title><path fill="#24194e" d="M573 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M580 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M573 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-12" data-level="0"><title>2026-09-12: level 0</title><path fill="#24194e" d="M588 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M595 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M588 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-19" data-level="0"><title>2026-09-19: level 0</title><path fill="#24194e" d="M603 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M610 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M603 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-09-26" data-level="0"><title>2026-09-26: level 0</title><path fill="#24194e" d="M618 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M625 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M618 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-03" data-level="0"><title>2026-10-03: level 0</title><path fill="#24194e" d="M633 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M640 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M633 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-10" data-level="1"><title>2026-10-10: level 1</title><path fill="#4826a1" d="M648 209l7 4V224l-7 -4Z"/><path fill="#301869" d="M655 213l6 -4V220l-6 4Z"/>
+<path fill="#8942ff" d="M648 209l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="650" y="215" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#8942ff" d="M648 209l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-17" data-level="0"><title>2026-10-17: level 0</title><path fill="#24194e" d="M663 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M670 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M663 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-24" data-level="0"><title>2026-10-24: level 0</title><path fill="#24194e" d="M678 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M685 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M678 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-10-31" data-level="0"><title>2026-10-31: level 0</title><path fill="#24194e" d="M693 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M700 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M693 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-07" data-level="0"><title>2026-11-07: level 0</title><path fill="#24194e" d="M708 218l7 4V224l-7 -4Z"/><path fill="#180f39" d="M715 222l6 -4V220l-6 4Z"/>
+<path fill="#392d70" d="M708 218l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-14" data-level="1"><title>2026-11-14: level 1</title><path fill="#4826a1" d="M723 209l7 4V224l-7 -4Z"/><path fill="#301869" d="M730 213l6 -4V220l-6 4Z"/>
+<path fill="#8942ff" d="M723 209l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="725" y="215" width="2" height="2.5" fill="#ffdf84"/>
+<path fill="#8942ff" d="M723 209l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-21" data-level="1"><title>2026-11-21: level 1</title><path fill="#4826a1" d="M738 209l7 4V224l-7 -4Z"/><path fill="#301869" d="M745 213l6 -4V220l-6 4Z"/>
+<path fill="#8942ff" d="M738 209l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="740" y="215" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#8942ff" d="M738 209l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-11-28" data-level="2"><title>2026-11-28: level 2</title><path fill="#6637a3" d="M753 200l7 4V224l-7 -4Z"/><path fill="#402472" d="M760 204l6 -4V220l-6 4Z"/>
+<path fill="#bc76ff" d="M753 200l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="755" y="206" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="762" y="215" width="2" height="2.5" fill="#ffdf84"/>
+<path fill="#bc76ff" d="M753 200l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-05" data-level="3"><title>2026-12-05: level 3</title><path fill="#166177" d="M768 191l7 4V224l-7 -4Z"/><path fill="#103452" d="M775 195l6 -4V220l-6 4Z"/>
+<path fill="#42f5d5" d="M768 191l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="770" y="197" width="2" height="2.5" fill="#ffdf84"/>
+<rect x="777" y="206" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="770" y="215" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#42f5d5" d="M768 191l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-12" data-level="1"><title>2026-12-12: level 1</title><path fill="#4826a1" d="M783 209l7 4V224l-7 -4Z"/><path fill="#301869" d="M790 213l6 -4V220l-6 4Z"/>
+<path fill="#8942ff" d="M783 209l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="785" y="215" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#8942ff" d="M783 209l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-19" data-level="2"><title>2026-12-19: level 2</title><path fill="#6637a3" d="M798 200l7 4V224l-7 -4Z"/><path fill="#402472" d="M805 204l6 -4V220l-6 4Z"/>
+<path fill="#bc76ff" d="M798 200l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="800" y="206" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="807" y="215" width="2" height="2.5" fill="#ffdf84"/>
+<path fill="#bc76ff" d="M798 200l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-26" data-level="2"><title>2026-12-26: level 2</title><path fill="#6637a3" d="M813 200l7 4V224l-7 -4Z"/><path fill="#402472" d="M820 204l6 -4V220l-6 4Z"/>
+<path fill="#bc76ff" d="M813 200l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="815" y="206" width="2" height="2.5" fill="#ffdf84"/>
+<rect x="822" y="215" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#bc76ff" d="M813 200l7 -4 6 4 -6 4Z"/></g>
 </g></svg>
