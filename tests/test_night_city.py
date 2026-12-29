@@ -90,7 +90,8 @@ class NightCityTests(unittest.TestCase):
                         self.assertIn(tmp/src,first)
                 self.assertNotIn("xi3ju",readme)
                 self.assertIn("contribution-grid-snake",readme)
-                self.assertIn("contribution-graph.svg",readme)
+                self.assertNotIn("contribution-graph.svg",readme)
+                self.assertIn("assets/night/city.svg",readme)
                 for repo in data.PROJECT_REPOS:
                     self.assertIn(f"github.com/{data.USERNAME}/{repo}", readme)
 

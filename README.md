@@ -36,10 +36,6 @@
 </p>
 
 <p align="center">
-  <img src="contribution-graph.svg" width="100%" alt="My 3D contribution calendar, showing daily GitHub activity levels from 0 to 4">
-</p>
-
-<p align="center">
   <img src="assets/night/projects.svg" width="100%" alt="Selected work · Skyline landmarks">
 </p>
 
