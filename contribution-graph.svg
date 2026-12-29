@@ -534,11 +534,12 @@
 <rect x="843" y="142" width="2" height="2.5" fill="#c5c5fb"/>
 <rect x="850" y="151" width="2" height="2.5" fill="#ffdf84"/>
 <path fill="#bc76ff" d="M841 136l7 -4 6 4 -6 4Z"/></g>
-<g data-day="2026-12-29" data-level="2"><title>2026-12-29: level 2</title><path fill="#6637a3" d="M856 136l7 4V160l-7 -4Z"/><path fill="#402472" d="M863 140l6 -4V156l-6 4Z"/>
-<path fill="#bc76ff" d="M856 136l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
-<rect x="858" y="142" width="2" height="2.5" fill="#ffdf84"/>
-<rect x="865" y="151" width="2" height="2.5" fill="#c5c5fb"/>
-<path fill="#bc76ff" d="M856 136l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-29" data-level="3"><title>2026-12-29: level 3</title><path fill="#166177" d="M856 127l7 4V160l-7 -4Z"/><path fill="#103452" d="M863 131l6 -4V156l-6 4Z"/>
+<path fill="#42f5d5" d="M856 127l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="858" y="133" width="2" height="2.5" fill="#ffdf84"/>
+<rect x="865" y="142" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="858" y="151" width="2" height="2.5" fill="#c5c5fb"/>
+<path fill="#42f5d5" d="M856 127l7 -4 6 4 -6 4Z"/></g>
 <g data-day="2025-12-31" data-level="0"><title>2025-12-31: level 0</title><path fill="#24194e" d="M69 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M76 174l6 -4V172l-6 4Z"/>
 <path fill="#392d70" d="M69 170l7 -4 6 4 -6 4Z"/></g>
 <g data-day="2026-01-07" data-level="0"><title>2026-01-07: level 0</title><path fill="#24194e" d="M84 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M91 174l6 -4V172l-6 4Z"/>
