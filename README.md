@@ -20,14 +20,10 @@
 
 ## 🐍 GitHub Activity
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vijuu03/vijuu03/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vijuu03/vijuu03/output/github-contribution-grid-snake.svg">
-  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/vijuu03/vijuu03/output/github-contribution-grid-snake.svg" width="100%">
-</picture>
+  <img src="contribution-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake">
 </p>
 <p align="center">
-  <img src="contribution-calendar.svg" width="100%" alt="Contribution calendar — 3D calendar of daily GitHub contribution levels from 0 to 4, 30 Dec 2025 – 29 Dec 2026">
+  <img src="contribution-calendar-dark.svg" width="100%" alt="Contribution calendar — 3D calendar of daily GitHub contribution levels from 0 to 4, 30 Dec 2025 – 29 Dec 2026">
 </p>
 
 ## 🚀 Selected Work
@@ -62,4 +58,4 @@
 
 <p align="center"><sub>Viju B</sub></p>
 
-<p align="center"><sub>Viju B · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vijuu03">GitSkins</a></sub></p>
+<p align="center"><sub>Viju B · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=footer&utm_content=vijuu03">GitSkins</a></sub></p>
