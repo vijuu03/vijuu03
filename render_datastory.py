@@ -61,7 +61,7 @@ PREVIEW = ROOT / "preview.html"
 DATA_JSON = ROOT / "datastory_data.json"
 GOL_SVG = ROOT / "game-of-life.svg"
 
-USERNAME = "xi3ju"
+USERNAME = "vijuu03"
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "")
 MAX_ATTEMPTS = 3
 TIMEOUT = 30
@@ -85,30 +85,30 @@ PROJECT_REPOS = [
 WORK_ROWS = [
     ("HireSense", "AI Resume Analyzer",
      "Browser-based resume analysis; skill and ATS scores are heuristics.",
-     "Demo", [("Live site", "https://xi3ju.github.io/hiresense/"),
-                  ("Repo", "https://github.com/xi3ju/hiresense")]),
+     "Demo", [("Live site", "https://vijuu03.github.io/hiresense/"),
+                  ("Repo", "https://github.com/vijuu03/hiresense")]),
     ("MeetScribe", "AI Meeting Assistant",
      "Meeting transcript workflows, summaries, action items and Q&A.",
-     "Demo", [("Live site", "https://xi3ju.github.io/meetscribe/"),
-                  ("Repo", "https://github.com/xi3ju/meetscribe")]),
+     "Demo", [("Live site", "https://vijuu03.github.io/meetscribe/"),
+                  ("Repo", "https://github.com/vijuu03/meetscribe")]),
     ("SecureNet-AI", "Network Intrusion Detection",
      "CNN-LSTM network-flow classification on CIC-IDS2017; evaluation in the notebook.",
-     "Repository", [("Repo", "https://github.com/xi3ju/SecureNet-AI")]),
+     "Repository", [("Repo", "https://github.com/vijuu03/SecureNet-AI")]),
     ("fraud-detector", "Credit Card Fraud Detection",
      "Imbalanced classification with precision, recall and F1 comparison.",
-     "Repository", [("Repo", "https://github.com/xi3ju/fraud-detector")]),
+     "Repository", [("Repo", "https://github.com/vijuu03/fraud-detector")]),
     ("Cognifyz-ML-Internship", "ML Internship Tasks",
      "Restaurant rating regression, cuisine classification and location analysis.",
-     "Repository", [("Repo", "https://github.com/xi3ju/Cognifyz-ML-Internship")]),
+     "Repository", [("Repo", "https://github.com/vijuu03/Cognifyz-ML-Internship")]),
     ("WinSlim", "Windows Debloat & Tweaks",
      "Windows 10/11 debloat & tweaks in PowerShell.",
-     "Repository", [("Repo", "https://github.com/xi3ju/winslim")]),
+     "Repository", [("Repo", "https://github.com/vijuu03/winslim")]),
     ("tidy", "File Organizer CLI (Rust)",
      "Sorts a folder's files by extension. Dry-run mode, never overwrites.",
-     "Repository", [("Repo", "https://github.com/xi3ju/tidy")]),
+     "Repository", [("Repo", "https://github.com/vijuu03/tidy")]),
     ("voice-assistant", "Free Local Voice Assistant",
      "Local speech recognition, Ollama inference and Piper voice synthesis.",
-     "Repository", [("Repo", "https://github.com/xi3ju/voice-assistant")]),
+     "Repository", [("Repo", "https://github.com/vijuu03/voice-assistant")]),
 ]
 WORK_STATUS_NOTE = "Demo = published GitHub Pages link; Repository = source and documentation."
 
@@ -486,7 +486,7 @@ def fetch_text(url, headers):
 
 
 def rest(path):
-    headers = {"User-Agent": "xi3ju-datastory/1.0",
+    headers = {"User-Agent": "vijuu03-datastory/1.0",
                "Accept": "application/vnd.github+json"}
     if GITHUB_TOKEN:
         headers["Authorization"] = "Bearer " + GITHUB_TOKEN
@@ -497,7 +497,7 @@ def graphql(query):
     body = json_dumps({"query": query}).encode("utf-8")
     headers = {"Authorization": "Bearer " + GITHUB_TOKEN,
                "Content-Type": "application/json",
-               "User-Agent": "xi3ju-datastory/1.0"}
+               "User-Agent": "vijuu03-datastory/1.0"}
     return fetch_json("POST", "https://api.github.com/graphql", headers, body)
 
 
@@ -509,7 +509,7 @@ def scrape_contributions():
     on each day cell. Returns {date: level} or raises if too few days.
     """
     html_text = fetch_text("https://github.com/users/%s/contributions" % USERNAME,
-                           {"User-Agent": "xi3ju-datastory/1.0"})
+                           {"User-Agent": "vijuu03-datastory/1.0"})
     days = {d: int(l) for d, l in
             re.findall(r'data-date="(\d{4}-\d{2}-\d{2})"[^>]*?data-level="(\d)"',
                        html_text)}
@@ -665,7 +665,7 @@ def gol_svg(board, seed_dates, generation):
                              % (x, y, cell, cell))
     return ('<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" '
             'viewBox="0 0 %d %d" role="img">\n'
-            '<title>Game of Life from xi3ju contribution grid</title>\n'
+            '<title>Game of Life from vijuu03 contribution grid</title>\n'
             '<desc>Seeded from contribution levels %s to %s; shown at Game of Life '
             'generation %d (the liveliest of the first 12).</desc>\n'
             '<rect x="1" y="1" width="%d" height="%d" rx="12" fill="#0A0A12" '
@@ -1125,7 +1125,7 @@ def graph_status_html(data):
             '    <p class="note center">Levels only (0–4). Total contributions unverified — not shown as a number.</p>\n'
             '    <h2>\U0001f4c8 Viju\'s Contribution Graph</h2>\n'
             '    <div class="center" style="margin-top:12px"><img src="contribution-graph.svg" '
-            'alt="xi3ju\'s contribution graph" style="max-width:100%%;border-radius:10px"></div>\n'
+            'alt="vijuu03\'s contribution graph" style="max-width:100%%;border-radius:10px"></div>\n'
             '    <p class="note center">Levels only (0–4), no counts.</p>'
             % (data["stars_received"], data["prs_total"], data["prs_merged"],
                st["current"] or 0, cur_dates, st["longest"] or 0, long_dates))
@@ -1175,6 +1175,18 @@ def main():
                              st["longest"], prov["contrib_grid"]))
     print("  total contributions: %s (%s)"
           % (data["total_contributions"], prov["contributions"]))
+    if "<!-- Night City -->" in README.read_text(encoding="utf-8"):
+        from night_city import render
+        if not from_cache and not prov["contrib_grid"].startswith("live"):
+            print("No live calendar available. Keeping the last good render.")
+            return 1
+        files = render(data, USERNAME, from_cache, graph_svg)
+        if not from_cache:
+            if cached and all(data.get(k) == cached.get(k) for k in data if k != "fetched_at"):
+                data["fetched_at"] = cached["fetched_at"]
+            DATA_JSON.write_text(json_dumps(data), encoding="utf-8")
+        print("Rendered and validated",len(files),"Night City SVGs.")
+        return 0
     # Game of Life from the real grid
     board, seed_start, seed_end = gol_board(data["contrib_days"])
     final, generation, seed_alive, final_alive = gol_run(board)

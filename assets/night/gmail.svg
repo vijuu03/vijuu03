@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="218" height="68" viewBox="0 0 218 68" role="img">
+<title>Email</title><desc></desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop offset="0" stop-color="#050316" stop-opacity="1"/><stop offset="0.333" stop-color="#11082c" stop-opacity="1"/><stop offset="0.667" stop-color="#221049" stop-opacity="1"/><stop offset="1" stop-color="#3d1059" stop-opacity="1"/></linearGradient><radialGradient id="horizon"><stop offset="0" stop-color="#5945f9" stop-opacity=".28"/><stop offset="0.5" stop-color="#5838ef" stop-opacity=".12"/><stop offset="1" stop-color="#6b3bef" stop-opacity="0"/></radialGradient><radialGradient id="violet"><stop offset="0" stop-color="#e531ff" stop-opacity=".24"/><stop offset="0.5" stop-color="#ca31fd" stop-opacity=".08"/><stop offset="1" stop-color="#dd46ff" stop-opacity="0"/></radialGradient><radialGradient id="moonlight"><stop offset="0" stop-color="#fff6b9" stop-opacity=".70"/><stop offset="0.333" stop-color="#ffdf92" stop-opacity=".31"/><stop offset="0.667" stop-color="#ffd9a1" stop-opacity=".09"/><stop offset="1" stop-color="#ffdda0" stop-opacity="0"/></radialGradient><linearGradient id="luna" x2="0" y2="1"><stop offset="0" stop-color="#ffffe6" stop-opacity="1"/><stop offset="0.5" stop-color="#fff4bf" stop-opacity="1"/><stop offset="1" stop-color="#ffdd92" stop-opacity="1"/></linearGradient><linearGradient id="west" x2="0" y2="1"><stop offset="0" stop-color="#211954" stop-opacity="1"/><stop offset="0.5" stop-color="#100d32" stop-opacity="1"/><stop offset="1" stop-color="#080820" stop-opacity="1"/></linearGradient><linearGradient id="east" x2="0" y2="1"><stop offset="0" stop-color="#151036" stop-opacity="1"/><stop offset="0.5" stop-color="#0b0925" stop-opacity="1"/><stop offset="1" stop-color="#06081e" stop-opacity="1"/></linearGradient><linearGradient id="comet"><stop offset="0" stop-color="#ebf9ff" stop-opacity="1"/><stop offset="1" stop-color="#afeaff" stop-opacity="0"/></linearGradient><filter id="glow" x="-80%" y="-150%" width="260%" height="400%"><feGaussianBlur stdDeviation="2.8"/></filter><clipPath id="bounds"><rect width="218" height="68" rx="20"/></clipPath></defs><style>
+@keyframes sparkle{0%,100%{opacity:.32}50%{opacity:1}}
+@keyframes shimmer{0%,100%{opacity:.65}50%{opacity:1}}
+@keyframes sweep{0%,66%{opacity:0;transform:translate(95px,-44px)}70%{opacity:.95}
+  81%,100%{opacity:0;transform:translate(-220px,101px)}}
+@keyframes drive{from{transform:translateX(-30px)}to{transform:translateX(980px)}}
+@keyframes rise{0%,36%,53%,100%{transform:scaleY(1)}42%{transform:scaleY(.08)}}
+@keyframes breathe{0%,100%{transform:scale(.96)}50%{transform:scale(1.05)}}
+@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.tw{animation:sparkle 3.6s ease-in-out infinite}
+.sh{animation:shimmer 5s ease-in-out infinite}
+.car{animation:drive 19s linear infinite}
+.bloom{animation:breathe 8s ease-in-out infinite}
+.orbit{animation:drift 9s ease-in-out infinite}
+.meteor{animation:sweep 12s linear infinite;opacity:0}
+.rise{animation:rise 20s cubic-bezier(.22,.8,.4,1) infinite backwards}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.car,.meteor{display:none}}
+</style>
+<g clip-path="url(#bounds)">
+<rect width="218" height="68" fill="url(#sky)"/>
+<ellipse cx="165.68" cy="61.88" rx="117.72" ry="47.6" fill="url(#horizon)"/>
+<ellipse cx="47.96" cy="68" rx="80.66" ry="33.32" fill="url(#violet)"/>
+<rect filter="url(#glow)" x="7" y="7" width="204" height="54" fill="none" rx="12" stroke="#ff79cb" stroke-width="2"/>
+<rect x="7" y="7" width="204" height="54" fill="none" rx="12" stroke="#ff79cb" stroke-width="2"/>
+<path fill="#ff79cb" transform="translate(34 22)" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/>
+<text x="127" y="42" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" letter-spacing="0" text-anchor="middle" fill="#ff79cb">Email</text>
+</g></svg>

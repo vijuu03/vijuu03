@@ -1,5 +1,5 @@
 # Refresh the public profile every four hours and commit only changed outputs.
-name: Regenerate Data Story profile
+name: Refresh Night City profile
 
 on:
   schedule:
@@ -9,9 +9,10 @@ on:
     branches: [main]
     paths:
       - "render_datastory.py"
+      - "night_city.py"
+      - "tests/test_night_city.py"
       - "tests/test_streaks.py"
-      - "profile-minimal-*.svg"
-      - "profile-typing.svg"
+      - "botanical.py"
       - ".github/workflows/datastory-daily.yml"
 
 concurrency:
@@ -31,10 +32,10 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Test streak calculations
+      - name: Test the calendar, profile graphics and streaks
         run: python3 -m unittest discover -s tests
 
-      - name: Regenerate Data Story README
+      - name: Build Night City and the contribution calendar
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 render_datastory.py --check
@@ -43,6 +44,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md game-of-life.svg contribution-graph.svg streaks.svg status.svg languages-bar.svg banner.svg pixel-bear.svg profile-card.svg datastory_data.json preview.html
+          git add assets/night/ contribution-graph.svg datastory_data.json
           git diff --cached --quiet || git commit -m "Refresh GitHub activity and streaks"
           git push

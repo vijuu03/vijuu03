@@ -1,61 +1,82 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Viju B</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 Data Science & ML • AI Builder • B.E. CSE, Sathyabama — building HireSense & MeetScribe.
-- 🎯 Open to roles in Chennai: Data Analyst, Junior Data Scientist, ML Intern.
-- 🐍 I build Python & AI tools that turn messy real-world data into things people can use.
-
-## 📊 GitHub Stats & Trophies
+<!-- Night City -->
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=vijuu03&theme=nightowl&hide_border=true&cache_seconds=86400" alt="vijuu03's GitHub Streak" />
+  <img src="assets/night/header.svg" width="100%" alt="Viju B (@vijuu03) · Data Science, Machine Learning and AI · B.E. CSE at Sathyabama, Chennai, India">
 </p>
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=vijuu03&theme=github-dark&mode=dark" alt="Viju B's GitHub Trophies" />
+  <img src="assets/night/city.svg" width="100%" alt="Night City, my last 365 days on GitHub. Each plot represents a day. Taller towers show more activity.">
 </p>
+
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=vijuu03&theme=github-dark&mode=dark" alt="vijuu03's Activity Graph" />
+  <img src="assets/night/stats.svg" width="100%" alt="After hours · GitHub stars, followers, public repositories, current streak and longest streak">
 </p>
+
+<p align="center">
+  <img src="assets/night/languages.svg" width="100%" alt="My five most used languages by code size across original public repositories">
+</p>
+
+<details>
+<summary><b>Languages and tools</b></summary>
+
+| Focus | Tools |
+| --- | --- |
+| Languages | Python, Java, JavaScript, HTML, CSS, Rust, PowerShell |
+| Data and machine learning | Jupyter, pandas, scikit-learn, TensorFlow, PyTorch, Google Colab |
+| APIs and databases | FastAPI, Flask, MySQL, SQLite |
+| Development | Git, GitHub, VS Code, Docker |
+
+</details>
 
 ## 🐍 GitHub Activity
+
 <p align="center">
-  <img src="contribution-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake">
-</p>
-<p align="center">
-  <img src="contribution-calendar-dark.svg" width="100%" alt="Contribution calendar — 3D calendar of daily GitHub contribution levels from 0 to 4, 30 Dec 2025 – 29 Dec 2026">
+  <img src="https://raw.githubusercontent.com/vijuu03/vijuu03/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated snake collecting my GitHub contributions">
 </p>
 
-## 🚀 Selected Work
-- **[HireSense](https://github.com/vijuu03/hiresense)** — AI Resume Analyzer: skill match, ATS score, salary estimate, resume builder. Runs in the browser. · [Live](https://vijuu03.github.io/hiresense/)
-- **[MeetScribe](https://github.com/vijuu03/meetscribe)** — AI Meeting Assistant: transcript, summary, action items, Q&A. Runs in the browser. · [Live](https://vijuu03.github.io/meetscribe/)
-- **[SecureNet-AI](https://github.com/vijuu03/SecureNet-AI)** — Network intrusion detection with a CNN-LSTM model, 97.41% test accuracy on CIC-IDS2017.
-- **[fraud-detector](https://github.com/vijuu03/fraud-detector)** — Credit card fraud detection on real Kaggle data (284,807 rows, 492 fraud). Random forest, F1 0.87. · [Live demo](https://vijuu03.github.io/fraud-detector/demo/)
-- **[Cognifyz-ML-Internship](https://github.com/vijuu03/Cognifyz-ML-Internship)** — ML internship tasks: restaurant rating prediction (R² 0.63), cuisine classification, location analysis.
-- **[WinSlim](https://github.com/vijuu03/winslim)** — Windows 10/11 debloat & tweaks tool in PowerShell.
-- **[tidy](https://github.com/vijuu03/tidy)** — File organizer CLI in Rust.
-- **[voice-assistant](https://github.com/vijuu03/voice-assistant)** — Free local voice assistant: Faster-Whisper listens, Ollama thinks, Piper speaks. No accounts, no keys.
+<p align="center">
+  <img src="contribution-graph.svg" width="100%" alt="My 3D contribution calendar, showing daily GitHub activity levels from 0 to 4">
+</p>
 
-## 🛠️ Languages & Tools
+<p align="center">
+  <img src="assets/night/projects.svg" width="100%" alt="Selected work · Skyline landmarks">
+</p>
 
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg" alt="PowerShell" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" alt="Rust" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <a href="https://github.com/vijuu03/hiresense"><img src="assets/night/hiresense.svg" width="49%" alt="HireSense · Compare a résumé with a job, check ATS fit and identify missing skills"></a>
+  <a href="https://github.com/vijuu03/meetscribe"><img src="assets/night/meetscribe.svg" width="49%" alt="MeetScribe · Transcribe meeting audio, generate a summary and extract action items"></a>
+</p>
 
-> ## Machine Learning & Data
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="Jupyter" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <a href="https://github.com/vijuu03/SecureNet-AI"><img src="assets/night/secure.svg" width="49%" alt="SecureNet-AI · CNN-LSTM network intrusion detection, 97.41% test accuracy on CIC-IDS2017"></a>
+  <a href="https://github.com/vijuu03/fraud-detector"><img src="assets/night/fraud.svg" width="49%" alt="Fraud Detector · Random forest on 284,807 credit card transactions with 492 fraud cases, F1 of 0.87"></a>
+</p>
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="Flask" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <b>Live demos</b> &nbsp; · &nbsp;
+  <a href="https://vijuu03.github.io/hiresense/">HireSense</a> &nbsp; · &nbsp;
+  <a href="https://vijuu03.github.io/meetscribe/">MeetScribe</a> &nbsp; · &nbsp;
+  <a href="https://vijuu03.github.io/fraud-detector/demo/">Fraud Detector</a>
+</p>
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+<details>
+<summary><b>Four more projects</b></summary>
 
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 0 8px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="Google Colab" width="48" height="48" style="margin: 4px;" /></p>
+- **[Cognifyz ML Internship](https://github.com/vijuu03/Cognifyz-ML-Internship)** — Predicting restaurant ratings, classifying cuisines and exploring location data.
+- **[Local Voice Assistant](https://github.com/vijuu03/voice-assistant)** — A voice assistant that runs locally with Faster-Whisper, Ollama and Piper.
+- **[WinSlim](https://github.com/vijuu03/winslim)** — A PowerShell utility for customizing Windows 10 and 11.
+- **[tidy](https://github.com/vijuu03/tidy)** — A Rust command-line tool that sorts files into folders by extension.
 
-## 🔗 Connect with Me
-<p align="center"><a href="https://github.com/vijuu03" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Github.svg" alt="GitHub" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://www.linkedin.com/in/viju-b-4499823b4" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:vijuaswin03@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://discord.com/users/796356535357931530" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Discord.svg" alt="Discord — jav.z" width="40" height="40" style="margin: 0 8px;"/></a></p>
+</details>
 
-<p align="center"><sub>Viju B</sub></p>
+<p align="center">
+  <img src="assets/night/contact.svg" width="100%" alt="Find me downtown · Contact Viju B">
+</p>
 
-<p align="center"><sub>Viju B · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=footer&utm_content=vijuu03">GitSkins</a></sub></p>
+<p align="center">
+  <a href="https://github.com/vijuu03"><img src="assets/night/github.svg" width="23%" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/viju-b-4499823b4"><img src="assets/night/linkedin.svg" width="23%" alt="LinkedIn"></a>
+  <a href="mailto:vijuaswin03@gmail.com"><img src="assets/night/gmail.svg" width="23%" alt="Email Viju B"></a>
+  <a href="https://discord.com/users/796356535357931530"><img src="assets/night/discord.svg" width="23%" alt="Discord · jav.z"></a>
+</p>
+
+<p align="center">Open to data analyst and junior data scientist roles and machine learning internships in Chennai.</p>
