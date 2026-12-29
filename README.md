@@ -16,37 +16,37 @@ I study computer science and engineering at Sathyabama Institute of Science and 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/xi3ju/hiresense"><img src="assets/garden/hire.svg" alt="HireSense" width="100%" /></a>
+<a href="https://github.com/vijuu03/hiresense"><img src="assets/garden/hire.svg" alt="HireSense" width="100%" /></a>
 
 See which skills your résumé covers and what’s missing for a specific role.
 
-[Code](https://github.com/xi3ju/hiresense) · [Live demo](https://xi3ju.github.io/hiresense/)
+[Code](https://github.com/vijuu03/hiresense) · [Live demo](https://vijuu03.github.io/hiresense/)
 
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/xi3ju/meetscribe"><img src="assets/garden/meet.svg" alt="MeetScribe" width="100%" /></a>
+<a href="https://github.com/vijuu03/meetscribe"><img src="assets/garden/meet.svg" alt="MeetScribe" width="100%" /></a>
 
 Summarize meetings, extract action items and ask questions about a transcript.
 
-[Code](https://github.com/xi3ju/meetscribe) · [Live demo](https://xi3ju.github.io/meetscribe/)
+[Code](https://github.com/vijuu03/meetscribe) · [Live demo](https://vijuu03.github.io/meetscribe/)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/xi3ju/fraud-detector"><img src="assets/garden/fraud.svg" alt="Credit card fraud detection" width="100%" /></a>
+<a href="https://github.com/vijuu03/fraud-detector"><img src="assets/garden/fraud.svg" alt="Credit card fraud detection" width="100%" /></a>
 
 Compare precision and recall on a credit card dataset where fraud is rare.
 
-[Code](https://github.com/xi3ju/fraud-detector) · [Notebook](https://github.com/xi3ju/fraud-detector/blob/main/fraud_detector.ipynb)
+[Code](https://github.com/vijuu03/fraud-detector) · [Notebook](https://github.com/vijuu03/fraud-detector/blob/main/fraud_detector.ipynb)
 
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/xi3ju/SecureNet-AI"><img src="assets/garden/secure.svg" alt="SecureNet AI" width="100%" /></a>
+<a href="https://github.com/vijuu03/SecureNet-AI"><img src="assets/garden/secure.svg" alt="SecureNet AI" width="100%" /></a>
 
 See how a CNN-LSTM model classifies network traffic in CIC-IDS2017.
 
-[Code](https://github.com/xi3ju/SecureNet-AI) · [Notebook](https://github.com/xi3ju/SecureNet-AI/blob/main/network-intrusion-detection-cic-ids-dataset.ipynb)
+[Code](https://github.com/vijuu03/SecureNet-AI) · [Notebook](https://github.com/vijuu03/SecureNet-AI/blob/main/network-intrusion-detection-cic-ids-dataset.ipynb)
 
 </td>
 </tr>
@@ -55,16 +55,16 @@ See how a CNN-LSTM model classifies network traffic in CIC-IDS2017.
 <details>
 <summary>More projects</summary>
 
-**[Restaurant analytics](https://github.com/xi3ju/Cognifyz-ML-Internship)**<br>
+**[Restaurant analytics](https://github.com/vijuu03/Cognifyz-ML-Internship)**<br>
 Predicts restaurant ratings, classifies cuisines and maps restaurants by city.
 
-**[Local voice assistant](https://github.com/xi3ju/voice-assistant)**<br>
+**[Local voice assistant](https://github.com/vijuu03/voice-assistant)**<br>
 Combines speech recognition, Ollama and Piper for spoken conversations on a PC.
 
-**[tidy](https://github.com/xi3ju/tidy)**<br>
+**[tidy](https://github.com/vijuu03/tidy)**<br>
 A Rust command-line tool that previews file moves before sorting files by extension.
 
-**[WinSlim](https://github.com/xi3ju/winslim)**<br>
+**[WinSlim](https://github.com/vijuu03/winslim)**<br>
 A PowerShell interface for reviewing and changing Windows settings.
 
 </details>
@@ -98,9 +98,9 @@ A PowerShell interface for reviewing and changing Windows settings.
 <!-- STREAKS-END -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xi3ju/xi3ju/output/github-contribution-grid-snake-dark.svg?v=garden">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xi3ju/xi3ju/output/github-contribution-grid-snake.svg?v=garden">
-  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/xi3ju/xi3ju/output/github-contribution-grid-snake.svg?v=garden" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vijuu03/vijuu03/output/github-contribution-grid-snake-dark.svg?v=garden">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vijuu03/vijuu03/output/github-contribution-grid-snake.svg?v=garden">
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/vijuu03/vijuu03/output/github-contribution-grid-snake.svg?v=garden" width="100%">
 </picture>
 
 <!-- DATASTORY-GRAPH-START -->
@@ -113,7 +113,7 @@ A PowerShell interface for reviewing and changing Windows settings.
 <sub>Snapshot from 29 Dec 2026. If GitHub is unavailable, the charts use saved data.</sub>
 <!-- DATASTORY-LANG-END -->
 
-[View contribution activity](https://github.com/xi3ju) · [Profile automation](https://github.com/xi3ju/xi3ju/actions)
+[View contribution activity](https://github.com/vijuu03) · [Profile automation](https://github.com/vijuu03/vijuu03/actions)
 
 <p align="center"><img src="assets/garden/footer.svg" alt="" width="100%" /></p>
 
