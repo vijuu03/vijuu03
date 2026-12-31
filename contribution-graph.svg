@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="920" height="269" viewBox="0 0 920 269" role="img">
-<title>Contribution calendar</title><desc>Daily GitHub activity for @vijuu03 from 0 to 4, 31 Dec 2025 – 30 Dec 2026.</desc>
+<title>Contribution calendar</title><desc>Daily GitHub activity for @vijuu03 from 0 to 4, 1 Jan 2026 – 31 Dec 2026.</desc>
 <defs><linearGradient id="sky" x2="0" y2="1"><stop offset="0" stop-color="#050316" stop-opacity="1"/><stop offset="0.333" stop-color="#11082c" stop-opacity="1"/><stop offset="0.667" stop-color="#221049" stop-opacity="1"/><stop offset="1" stop-color="#3d1059" stop-opacity="1"/></linearGradient><radialGradient id="horizon"><stop offset="0" stop-color="#5945f9" stop-opacity=".28"/><stop offset="0.5" stop-color="#5838ef" stop-opacity=".12"/><stop offset="1" stop-color="#6b3bef" stop-opacity="0"/></radialGradient><radialGradient id="violet"><stop offset="0" stop-color="#e531ff" stop-opacity=".24"/><stop offset="0.5" stop-color="#ca31fd" stop-opacity=".08"/><stop offset="1" stop-color="#dd46ff" stop-opacity="0"/></radialGradient><radialGradient id="moonlight"><stop offset="0" stop-color="#fff6b9" stop-opacity=".70"/><stop offset="0.333" stop-color="#ffdf92" stop-opacity=".31"/><stop offset="0.667" stop-color="#ffd9a1" stop-opacity=".09"/><stop offset="1" stop-color="#ffdda0" stop-opacity="0"/></radialGradient><linearGradient id="luna" x2="0" y2="1"><stop offset="0" stop-color="#ffffe6" stop-opacity="1"/><stop offset="0.5" stop-color="#fff4bf" stop-opacity="1"/><stop offset="1" stop-color="#ffdd92" stop-opacity="1"/></linearGradient><linearGradient id="west" x2="0" y2="1"><stop offset="0" stop-color="#211954" stop-opacity="1"/><stop offset="0.5" stop-color="#100d32" stop-opacity="1"/><stop offset="1" stop-color="#080820" stop-opacity="1"/></linearGradient><linearGradient id="east" x2="0" y2="1"><stop offset="0" stop-color="#151036" stop-opacity="1"/><stop offset="0.5" stop-color="#0b0925" stop-opacity="1"/><stop offset="1" stop-color="#06081e" stop-opacity="1"/></linearGradient><linearGradient id="comet"><stop offset="0" stop-color="#ebf9ff" stop-opacity="1"/><stop offset="1" stop-color="#afeaff" stop-opacity="0"/></linearGradient><filter id="glow" x="-80%" y="-150%" width="260%" height="400%"><feGaussianBlur stdDeviation="2.8"/></filter><clipPath id="bounds"><rect width="920" height="269" rx="20"/></clipPath></defs><style>
 @keyframes sparkle{0%,100%{opacity:.32}50%{opacity:1}}
 @keyframes shimmer{0%,100%{opacity:.65}50%{opacity:1}}
@@ -143,7 +143,7 @@
 <circle cx="630" cy="239" r="1.1" fill="#e2deff" opacity="0.76"/>
 <circle cx="800" cy="23" r="0.6" fill="#e2deff" opacity="0.56"/>
 <text x="36" y="41" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="700" letter-spacing="2.8" text-anchor="start" fill="#d1cbff">CONTRIBUTION CALENDAR</text>
-<text x="884" y="41" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="500" letter-spacing="0" text-anchor="end" fill="#c5c5fb">31 Dec 2025 – 30 Dec 2026</text>
+<text x="884" y="41" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="500" letter-spacing="0" text-anchor="end" fill="#c5c5fb">1 Jan 2026 – 31 Dec 2026</text>
 <text x="36" y="73" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="start" fill="#c5c5fb">Daily level</text>
 <path fill="#392d70" d="M121 68l10 -5 10 5 -10 5Z"/>
 <text x="145" y="73" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="start" fill="#c5c5fb">0</text>
@@ -538,8 +538,6 @@
 <rect x="865" y="142" width="2" height="2.5" fill="#c5c5fb"/>
 <rect x="858" y="151" width="2" height="2.5" fill="#c5c5fb"/>
 <path fill="#42f5d5" d="M856 127l7 -4 6 4 -6 4Z"/></g>
-<g data-day="2025-12-31" data-level="0"><title>2025-12-31: level 0</title><path fill="#24194e" d="M69 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M76 174l6 -4V172l-6 4Z"/>
-<path fill="#392d70" d="M69 170l7 -4 6 4 -6 4Z"/></g>
 <g data-day="2026-01-07" data-level="0"><title>2026-01-07: level 0</title><path fill="#24194e" d="M84 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M91 174l6 -4V172l-6 4Z"/>
 <path fill="#392d70" d="M84 170l7 -4 6 4 -6 4Z"/></g>
 <g data-day="2026-01-14" data-level="0"><title>2026-01-14: level 0</title><path fill="#24194e" d="M99 170l7 4V176l-7 -4Z"/><path fill="#180f39" d="M106 174l6 -4V172l-6 4Z"/>
@@ -783,6 +781,8 @@
 <rect x="829" y="174" width="2" height="2.5" fill="#c5c5fb"/>
 <rect x="836" y="183" width="2" height="2.5" fill="#c5c5fb"/>
 <path fill="#bc76ff" d="M827 168l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-31" data-level="0"><title>2026-12-31: level 0</title><path fill="#24194e" d="M842 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M849 190l6 -4V188l-6 4Z"/>
+<path fill="#392d70" d="M842 186l7 -4 6 4 -6 4Z"/></g>
 <g data-day="2026-01-02" data-level="0"><title>2026-01-02: level 0</title><path fill="#24194e" d="M55 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M62 206l6 -4V204l-6 4Z"/>
 <path fill="#392d70" d="M55 202l7 -4 6 4 -6 4Z"/></g>
 <g data-day="2026-01-09" data-level="0"><title>2026-01-09: level 0</title><path fill="#24194e" d="M70 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M77 206l6 -4V204l-6 4Z"/>
