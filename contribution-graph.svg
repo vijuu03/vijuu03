@@ -781,8 +781,11 @@
 <rect x="829" y="174" width="2" height="2.5" fill="#c5c5fb"/>
 <rect x="836" y="183" width="2" height="2.5" fill="#c5c5fb"/>
 <path fill="#bc76ff" d="M827 168l7 -4 6 4 -6 4Z"/></g>
-<g data-day="2026-12-31" data-level="0"><title>2026-12-31: level 0</title><path fill="#24194e" d="M842 186l7 4V192l-7 -4Z"/><path fill="#180f39" d="M849 190l6 -4V188l-6 4Z"/>
-<path fill="#392d70" d="M842 186l7 -4 6 4 -6 4Z"/></g>
+<g data-day="2026-12-31" data-level="2"><title>2026-12-31: level 2</title><path fill="#6637a3" d="M842 168l7 4V192l-7 -4Z"/><path fill="#402472" d="M849 172l6 -4V188l-6 4Z"/>
+<path fill="#bc76ff" d="M842 168l7 -4 6 4 -6 4Z" opacity=".6" filter="url(#glow)"/>
+<rect x="844" y="174" width="2" height="2.5" fill="#c5c5fb"/>
+<rect x="851" y="183" width="2" height="2.5" fill="#ffdf84"/>
+<path fill="#bc76ff" d="M842 168l7 -4 6 4 -6 4Z"/></g>
 <g data-day="2026-01-02" data-level="0"><title>2026-01-02: level 0</title><path fill="#24194e" d="M55 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M62 206l6 -4V204l-6 4Z"/>
 <path fill="#392d70" d="M55 202l7 -4 6 4 -6 4Z"/></g>
 <g data-day="2026-01-09" data-level="0"><title>2026-01-09: level 0</title><path fill="#24194e" d="M70 202l7 4V208l-7 -4Z"/><path fill="#180f39" d="M77 206l6 -4V204l-6 4Z"/>
